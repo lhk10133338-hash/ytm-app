@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T09:15:32+00:00",
- "count": 460,
+ "generatedAt": "2026-11-28T15:11:36+00:00",
+ "count": 447,
  "genres": [
   "K-POP",
   "발라드",
@@ -34,9 +34,9 @@
    "playlist": "BOYNEXTDOOR",
    "genre": "K-POP",
    "playlistId": "PL_Cqw69_m_yzndHP69oTCny_i7bt3Tn-M",
-   "found": 16,
-   "added": 14,
-   "rejected": 84
+   "found": 0,
+   "added": 0,
+   "rejected": 0
   },
   {
    "key": "aespa",
@@ -851,26 +851,6 @@
    "embedCheck": "player+oembed"
   },
   {
-   "videoId": "ic31SJ4uK4Y",
-   "title": "I Feel Good",
-   "artist": "BOYNEXTDOOR",
-   "duration": "3:14",
-   "durationSec": 194,
-   "thumbnail": "https://i.ytimg.com/vi/ic31SJ4uK4Y/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "BOYNEXTDOOR",
-   "moods": [
-    "신나는",
-    "청량"
-   ],
-   "views": 39680412,
-   "publishedAt": "",
-   "channel": "HYBE LABELS",
-   "rawTitle": "BOYNEXTDOOR (보이넥스트도어) 'I Feel Good' Official MV",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
    "videoId": "fqBAzCH4-9g",
    "title": "Roller Coaster",
    "artist": "NMIXX",
@@ -924,26 +904,6 @@
    "publishedAt": "",
    "channel": "JYP Entertainment",
    "rawTitle": "NMIXX “Soñar (Breaker)” M/V",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
-   "videoId": "yAtew9dZX_E",
-   "title": "Hollywood Action",
-   "artist": "BOYNEXTDOOR",
-   "duration": "2:36",
-   "durationSec": 156,
-   "thumbnail": "https://i.ytimg.com/vi/yAtew9dZX_E/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "BOYNEXTDOOR",
-   "moods": [
-    "신나는",
-    "청량"
-   ],
-   "views": 36623598,
-   "publishedAt": "",
-   "channel": "HYBE LABELS",
-   "rawTitle": "BOYNEXTDOOR (보이넥스트도어) 'Hollywood Action' Official MV",
    "embedOk": true,
    "embedCheck": "player+oembed"
   },
@@ -1058,7 +1018,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 27813117,
+   "views": 27839993,
    "publishedAt": "2026-11-09",
    "channel": "SMTOWN",
    "rawTitle": "NCT DREAM 엔시티 드림 'Boogie Woogie' MV",
@@ -1081,26 +1041,6 @@
    "publishedAt": "",
    "channel": "SMTOWN",
    "rawTitle": "aespa 에스파 'Welcome To MY World (Feat. nævis)' MV",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
-   "videoId": "zGsj0fDHB_s",
-   "title": "VIRAL",
-   "artist": "BOYNEXTDOOR",
-   "duration": "3:29",
-   "durationSec": 209,
-   "thumbnail": "https://i.ytimg.com/vi/zGsj0fDHB_s/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "BOYNEXTDOOR",
-   "moods": [
-    "신나는",
-    "청량"
-   ],
-   "views": 25794459,
-   "publishedAt": "",
-   "channel": "HYBE LABELS",
-   "rawTitle": "BOYNEXTDOOR (보이넥스트도어) 'VIRAL' Official MV",
    "embedOk": true,
    "embedCheck": "player+oembed"
   },
@@ -1215,7 +1155,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 20906911,
+   "views": 21048454,
    "publishedAt": "2026-11-20",
    "channel": "HYBE LABELS",
    "rawTitle": "SANTOS BRAVOS x &TEAM - “ORIGAMI” OFFICIAL MV",
@@ -1352,7 +1292,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 15373115,
+   "views": 15382505,
    "publishedAt": "2026-10-25",
    "channel": "SMTOWN",
    "rawTitle": "RIIZE 라이즈 'Insomnia' MV",
@@ -1371,7 +1311,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 14455409,
+   "views": 14455472,
    "publishedAt": "2026-02-08",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "2026 YG SPECIAL AUDITION : GO! DEBUT",
@@ -1429,32 +1369,12 @@
    "moods": [
     "신나는"
    ],
-   "views": 12664530,
+   "views": 12664552,
    "publishedAt": "2025-08-17",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "TREASURE & BABYMONSTER | YG ANNOUNCEMENT",
    "embedOk": true,
    "embedCheck": "rss"
-  },
-  {
-   "videoId": "WI4__7z_dJw",
-   "title": "ANIMAL",
-   "artist": "BOYNEXTDOOR",
-   "duration": "2:56",
-   "durationSec": 176,
-   "thumbnail": "https://i.ytimg.com/vi/WI4__7z_dJw/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "BOYNEXTDOOR",
-   "moods": [
-    "신나는",
-    "청량"
-   ],
-   "views": 12238124,
-   "publishedAt": "2026-09-28",
-   "channel": "HYBE LABELS",
-   "rawTitle": "BOYNEXTDOOR (보이넥스트도어) 'ANIMAL' Official MV",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
   },
   {
    "videoId": "PgOGYHPoPsE",
@@ -1476,26 +1396,6 @@
    "embedCheck": "player+oembed"
   },
   {
-   "videoId": "Dbxfo8YBkYE",
-   "title": "Count To Love",
-   "artist": "BOYNEXTDOOR",
-   "duration": "4:11",
-   "durationSec": 251,
-   "thumbnail": "https://i.ytimg.com/vi/Dbxfo8YBkYE/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "BOYNEXTDOOR",
-   "moods": [
-    "신나는",
-    "청량"
-   ],
-   "views": 11520359,
-   "publishedAt": "",
-   "channel": "HYBE LABELS",
-   "rawTitle": "BOYNEXTDOOR (보이넥스트도어) 'Count To Love' Official MV",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
    "videoId": "PYoXSXuQlls",
    "title": "GO! DEBUT #2",
    "artist": "2026 YG SPECIAL AUDITION",
@@ -1507,7 +1407,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 11205554,
+   "views": 11205574,
    "publishedAt": "2026-02-12",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "2026 YG SPECIAL AUDITION : GO! DEBUT #2",
@@ -1546,32 +1446,12 @@
    "moods": [
     "신나는"
    ],
-   "views": 10472561,
+   "views": 10472628,
    "publishedAt": "2026-03-03",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "2026 YG PLAN | YG ANNOUNCEMENT",
    "embedOk": true,
    "embedCheck": "rss"
-  },
-  {
-   "videoId": "WxGWMI2B7r8",
-   "title": "똑똑똑",
-   "artist": "BOYNEXTDOOR",
-   "duration": "2:47",
-   "durationSec": 167,
-   "thumbnail": "https://i.ytimg.com/vi/WxGWMI2B7r8/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "BOYNEXTDOOR",
-   "moods": [
-    "신나는",
-    "청량"
-   ],
-   "views": 10422009,
-   "publishedAt": "",
-   "channel": "HYBE LABELS",
-   "rawTitle": "BOYNEXTDOOR (보이넥스트도어) '똑똑똑' Official MV",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
   },
   {
    "videoId": "wsiGUcSDGgg",
@@ -1623,7 +1503,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 7454140,
+   "views": 7454154,
    "publishedAt": "2026-01-05",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "2025-26 TREASURE TOUR [PULSE ON] - SPOT VIDEO",
@@ -1642,7 +1522,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 7245846,
+   "views": 7246159,
    "publishedAt": "2026-04-29",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "BABYMONSTER, TREASURE, AND UPCOMING ROOKIES | YG ANNOUNCEMENT",
@@ -1680,7 +1560,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 5966516,
+   "views": 5966644,
    "publishedAt": "2026-03-13",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "TREASURE - 2025-26 TOUR [PULSE ON] IN OSAKA ‘쾌지나 칭칭 + VolKno' LIVE PERFORMANCE",
@@ -1699,7 +1579,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 5903800,
+   "views": 5904291,
    "publishedAt": "2026-02-27",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "TREASURE - 2025-26 TOUR [PULSE ON] IN KANAGAWA ‘KING KONG’ JP Ver. LIVE PERFORMANCE",
@@ -1718,7 +1598,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 5785226,
+   "views": 5785655,
    "publishedAt": "2026-02-20",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "TREASURE - 2025-26 TOUR [PULSE ON] IN KANAGAWA ‘음 (MMM)’ JP Ver. LIVE PERFORMANCE",
@@ -1776,7 +1656,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 5284692,
+   "views": 5285112,
    "publishedAt": "2026-10-26",
    "channel": "SMTOWN",
    "rawTitle": "XIAOJUN 샤오쥔 'Hey, Somebody (English Ver.)' MV",
@@ -1917,26 +1797,6 @@
    "embedCheck": "player+oembed"
   },
   {
-   "videoId": "ntLoF0LnAwY",
-   "title": "Boom Boom Boom",
-   "artist": "BOYNEXTDOOR",
-   "duration": "3:35",
-   "durationSec": 215,
-   "thumbnail": "https://i.ytimg.com/vi/ntLoF0LnAwY/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "BOYNEXTDOOR",
-   "moods": [
-    "신나는",
-    "청량"
-   ],
-   "views": 3514099,
-   "publishedAt": "",
-   "channel": "HYBE LABELS",
-   "rawTitle": "BOYNEXTDOOR (보이넥스트도어) 'Boom Boom Boom' Official MV",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
    "videoId": "f-LQoNN3hIk",
    "title": "Armageddon",
    "artist": "aespa",
@@ -1967,7 +1827,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 3419292,
+   "views": 3419657,
    "publishedAt": "2026-10-19",
    "channel": "SMTOWN",
    "rawTitle": "MAX CHANGMIN 최강창민 'All Of My Life' MV",
@@ -2033,24 +1893,23 @@
    "embedCheck": "player+oembed"
   },
   {
-   "videoId": "dTWxjbJZ238",
-   "title": "ADIOS!",
-   "artist": "BOYNEXTDOOR",
-   "duration": "3:58",
-   "durationSec": 238,
-   "thumbnail": "https://i.ytimg.com/vi/dTWxjbJZ238/hqdefault.jpg",
+   "videoId": "QrxDetnioXA",
+   "title": "BOY",
+   "artist": "NAYEON",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/QrxDetnioXA/hqdefault.jpg",
    "genre": "K-POP",
-   "playlist": "BOYNEXTDOOR",
+   "playlist": "최신 K-POP · JYP",
    "moods": [
-    "신나는",
-    "청량"
+    "신나는"
    ],
-   "views": 2741640,
-   "publishedAt": "",
-   "channel": "HYBE LABELS",
-   "rawTitle": "BOYNEXTDOOR (보이넥스트도어) 'ADIOS!' Official MV",
+   "views": 2868835,
+   "publishedAt": "2026-11-26",
+   "channel": "JYP Entertainment",
+   "rawTitle": "NAYEON “BOY” M/V",
    "embedOk": true,
-   "embedCheck": "player+oembed"
+   "embedCheck": "rss"
   },
   {
    "videoId": "HwDxuWPFHsc",
@@ -2110,25 +1969,6 @@
    "embedCheck": "player+oembed"
   },
   {
-   "videoId": "QrxDetnioXA",
-   "title": "BOY",
-   "artist": "NAYEON",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/QrxDetnioXA/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "최신 K-POP · JYP",
-   "moods": [
-    "신나는"
-   ],
-   "views": 2576264,
-   "publishedAt": "2026-11-26",
-   "channel": "JYP Entertainment",
-   "rawTitle": "NAYEON “BOY” M/V",
-   "embedOk": true,
-   "embedCheck": "rss"
-  },
-  {
    "videoId": "k8fSPMXWAR4",
    "title": "We Are NewJeans",
    "artist": "NewJeans",
@@ -2179,7 +2019,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 2318423,
+   "views": 2321398,
    "publishedAt": "2026-10-19",
    "channel": "SMTOWN",
    "rawTitle": "NCT DREAM 엔시티 드림 'The Sun' MV",
@@ -2276,7 +2116,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 1845416,
+   "views": 1865639,
    "publishedAt": "2026-11-20",
    "channel": "HYBE LABELS",
    "rawTitle": "The Wildcard Club 'Click Flick' Official MV  |  AmaLee, Dokibird, ironmouse, Rin Penrose",
@@ -2314,7 +2154,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 1713714,
+   "views": 1716157,
    "publishedAt": "2026-11-03",
    "channel": "SMTOWN",
    "rawTitle": "Red Velvet - IRENE & SEULGI 'Cheetah' MV",
@@ -2429,7 +2269,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 1307009,
+   "views": 1310879,
    "publishedAt": "2026-10-18",
    "channel": "SMTOWN",
    "rawTitle": "Hearts2Hearts 하츠투하츠 'ICONIC HEART (Korean Ver.)' MV",
@@ -2467,7 +2307,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 982238,
+   "views": 983068,
    "publishedAt": "2026-08-10",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "2026 YG GLOBAL AUDITION",
@@ -2532,26 +2372,6 @@
    "embedCheck": "player+oembed"
   },
   {
-   "videoId": "N81YPi3sa08",
-   "title": "(보이넥스트도어) HOME Film Essay: Finding HOME",
-   "artist": "BOYNEXTDOOR",
-   "duration": "9:10",
-   "durationSec": 550,
-   "thumbnail": "https://i.ytimg.com/vi/N81YPi3sa08/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "BOYNEXTDOOR",
-   "moods": [
-    "신나는",
-    "청량"
-   ],
-   "views": 516249,
-   "publishedAt": "",
-   "channel": "HYBE LABELS",
-   "rawTitle": "BOYNEXTDOOR (보이넥스트도어) [HOME] Film Essay: Finding HOME",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
    "videoId": "pL5qXizDiwI",
    "title": "Fe3O4: STICK OUT",
    "artist": "NMIXX",
@@ -2591,26 +2411,6 @@
    "embedCheck": "player+oembed"
   },
   {
-   "videoId": "SlqKSSJdn6Q",
-   "title": "LOVE?",
-   "artist": "BOYNEXTDOOR",
-   "duration": "2:47",
-   "durationSec": 167,
-   "thumbnail": "https://i.ytimg.com/vi/SlqKSSJdn6Q/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "BOYNEXTDOOR",
-   "moods": [
-    "신나는",
-    "청량"
-   ],
-   "views": 441938,
-   "publishedAt": "",
-   "channel": "HYBE LABELS",
-   "rawTitle": "BOYNEXTDOOR JP 2nd Single 『BOYLIFE』 Story Film : LOVE?",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
    "videoId": "oRd5E2eqDOE",
    "title": "Fe3O4: Declaration",
    "artist": "NMIXX",
@@ -2630,66 +2430,6 @@
    "embedCheck": "player+oembed"
   },
   {
-   "videoId": "_PfbkaThyzA",
-   "title": "OVERDRIVE ver.",
-   "artist": "BOYNEXTDOOR   HOME: DELUXE Concept Film",
-   "duration": "1:31",
-   "durationSec": 91,
-   "thumbnail": "https://i.ytimg.com/vi/_PfbkaThyzA/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "BOYNEXTDOOR",
-   "moods": [
-    "신나는",
-    "청량"
-   ],
-   "views": 302126,
-   "publishedAt": "2026-09-15",
-   "channel": "HYBE LABELS",
-   "rawTitle": "BOYNEXTDOOR (보이넥스트도어) [HOME: DELUXE] Concept Film : OVERDRIVE ver.",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
-   "videoId": "c9Wro8wTMkk",
-   "title": "(보이넥스트도어) HOME: DELUXE Sneak Peek",
-   "artist": "BOYNEXTDOOR",
-   "duration": "2:45",
-   "durationSec": 165,
-   "thumbnail": "https://i.ytimg.com/vi/c9Wro8wTMkk/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "BOYNEXTDOOR",
-   "moods": [
-    "신나는",
-    "청량"
-   ],
-   "views": 301039,
-   "publishedAt": "2026-09-21",
-   "channel": "HYBE LABELS",
-   "rawTitle": "BOYNEXTDOOR (보이넥스트도어) [HOME: DELUXE] Sneak Peek",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
-   "videoId": "vIJdmQDMA3c",
-   "title": "HAZE ver.",
-   "artist": "BOYNEXTDOOR   HOME: DELUXE Concept Film",
-   "duration": "1:18",
-   "durationSec": 78,
-   "thumbnail": "https://i.ytimg.com/vi/vIJdmQDMA3c/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "BOYNEXTDOOR",
-   "moods": [
-    "신나는",
-    "청량"
-   ],
-   "views": 292798,
-   "publishedAt": "",
-   "channel": "HYBE LABELS",
-   "rawTitle": "BOYNEXTDOOR (보이넥스트도어) [HOME: DELUXE] Concept Film : HAZE ver.",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
    "videoId": "7DEfcJ1kzGg",
    "title": "2026 BIGHIT MUSIC GLOBAL AUDITION Message From #CORTIS",
    "artist": "Various Artists",
@@ -2701,7 +2441,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 263348,
+   "views": 267190,
    "publishedAt": "2026-11-24",
    "channel": "HYBE LABELS",
    "rawTitle": "[2026 BIGHIT MUSIC GLOBAL AUDITION] 🌟 Message From #CORTIS",
@@ -2818,7 +2558,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 182102,
+   "views": 182917,
    "publishedAt": "2026-11-16",
    "channel": "HYBE LABELS",
    "rawTitle": "TXT (투모로우바이투게더) ‘Angel Bite’ Official MV",
@@ -2877,7 +2617,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 157770,
+   "views": 158445,
    "publishedAt": "2026-11-19",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "[Playlist] 고작 이별하기 위해 널 사랑한 건 아닌데 (Singing My Blues)",
@@ -2896,7 +2636,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 145369,
+   "views": 145736,
    "publishedAt": "2026-11-13",
    "channel": "HYBE LABELS",
    "rawTitle": "#ENHYPEN (#엔하이픈) 'I Want You' Official MV",
@@ -2915,32 +2655,12 @@
    "moods": [
     "신나는"
    ],
-   "views": 139906,
+   "views": 140225,
    "publishedAt": "2026-11-20",
    "channel": "JYP Entertainment",
    "rawTitle": "NAYEON \"BABY ANGEL\" M/V",
    "embedOk": true,
    "embedCheck": "rss"
-  },
-  {
-   "videoId": "MfXDnkug92c",
-   "title": "BUNKER ver.",
-   "artist": "BOYNEXTDOOR   HOME Concept Film",
-   "duration": "1:12",
-   "durationSec": 72,
-   "thumbnail": "https://i.ytimg.com/vi/MfXDnkug92c/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "BOYNEXTDOOR",
-   "moods": [
-    "신나는",
-    "청량"
-   ],
-   "views": 128458,
-   "publishedAt": "",
-   "channel": "HYBE LABELS",
-   "rawTitle": "BOYNEXTDOOR (보이넥스트도어) [HOME] Concept Film : BUNKER ver.",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
   },
   {
    "videoId": "u33Nma8tW5A",
@@ -2954,10 +2674,29 @@
    "moods": [
     "신나는"
    ],
-   "views": 109772,
+   "views": 117737,
    "publishedAt": "2026-11-26",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "[Playlist] 힙합은 기세다. YG HIPHOP ARCHIVE | 1997-2026",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "ZdfyhBNw8uA",
+   "title": "우리 오늘부터 1일!",
+   "artist": "우정으로 지키는 나무 l NEXZ l",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/ZdfyhBNw8uA/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · JYP",
+   "moods": [
+    "신나는"
+   ],
+   "views": 59520,
+   "publishedAt": "2026-11-24",
+   "channel": "JYP Entertainment",
+   "rawTitle": "우정으로 지키는 나무 l NEXZ l \"우리 오늘부터 1일!\" 열정 만렙 신입들의 우당탕탕 클럽 적응기",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -2974,29 +2713,10 @@
     "신나는",
     "청량"
    ],
-   "views": 59145,
+   "views": 59421,
    "publishedAt": "2026-11-24",
    "channel": "1theK (원더케이)",
    "rawTitle": "[MV] Lee Ye ji(이예지) _ Critical Love",
-   "embedOk": true,
-   "embedCheck": "rss"
-  },
-  {
-   "videoId": "ZdfyhBNw8uA",
-   "title": "우리 오늘부터 1일!",
-   "artist": "우정으로 지키는 나무 l NEXZ l",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/ZdfyhBNw8uA/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "최신 K-POP · JYP",
-   "moods": [
-    "신나는"
-   ],
-   "views": 59006,
-   "publishedAt": "2026-11-24",
-   "channel": "JYP Entertainment",
-   "rawTitle": "우정으로 지키는 나무 l NEXZ l \"우리 오늘부터 1일!\" 열정 만렙 신입들의 우당탕탕 클럽 적응기",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -3053,7 +2773,7 @@
     "신나는",
     "청량"
    ],
-   "views": 45893,
+   "views": 47731,
    "publishedAt": "2026-11-26",
    "channel": "1theK (원더케이)",
    "rawTitle": "[MV] KIIRAS(키라스) _ OVER U",
@@ -3073,7 +2793,7 @@
     "신나는",
     "청량"
    ],
-   "views": 43991,
+   "views": 45494,
    "publishedAt": "2026-11-25",
    "channel": "1theK (원더케이)",
    "rawTitle": "[MV] KISS OF LIFE _ Greedy",
@@ -3092,7 +2812,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 35469,
+   "views": 35648,
    "publishedAt": "2026-11-24",
    "channel": "SMTOWN",
    "rawTitle": "SMTOWN RUN CLUB 26 | Recap Video",
@@ -3132,30 +2852,10 @@
     "신나는",
     "청량"
    ],
-   "views": 26940,
+   "views": 27390,
    "publishedAt": "2026-11-26",
    "channel": "1theK (원더케이)",
    "rawTitle": "[MV] HANHAE(한해), Moon Se Yoon(문세윤) _ Love Again (feat. 제나 of RESCENE)",
-   "embedOk": true,
-   "embedCheck": "rss"
-  },
-  {
-   "videoId": "eSZiBdwbDH4",
-   "title": "MV Jang Min Ho(장민호) _ Mountain, Life(산, 삶)",
-   "artist": "Various Artists",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/eSZiBdwbDH4/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "최신 K-POP · 1theK",
-   "moods": [
-    "신나는",
-    "청량"
-   ],
-   "views": 24317,
-   "publishedAt": "2026-11-24",
-   "channel": "1theK (원더케이)",
-   "rawTitle": "[MV] Jang Min Ho(장민호) _ Mountain, Life(산, 삶)",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -3192,7 +2892,7 @@
     "신나는",
     "청량"
    ],
-   "views": 11983,
+   "views": 12094,
    "publishedAt": "2026-11-24",
    "channel": "1theK (원더케이)",
    "rawTitle": "[MV] WONDER ATTACK _ Ready To Dive",
@@ -3212,7 +2912,7 @@
     "신나는",
     "청량"
    ],
-   "views": 8922,
+   "views": 9034,
    "publishedAt": "2026-11-25",
    "channel": "1theK (원더케이)",
    "rawTitle": "[MV] Shin In Ryu(신인류) _ Noon Race(정오의 레이스)",
@@ -3252,7 +2952,7 @@
     "신나는",
     "청량"
    ],
-   "views": 7851,
+   "views": 8451,
    "publishedAt": "2026-11-27",
    "channel": "1theK (원더케이)",
    "rawTitle": "[MV] YEJAN (Gavy NJ)(예잔 (가비엔제이)) _ HOME",
@@ -3272,7 +2972,7 @@
     "신나는",
     "청량"
    ],
-   "views": 5799,
+   "views": 5938,
    "publishedAt": "2026-11-27",
    "channel": "1theK (원더케이)",
    "rawTitle": "[MV] SHINCHON BLUES(신촌 블루스) _ Standing on the street(거리에 서서)",
@@ -3292,7 +2992,7 @@
     "신나는",
     "청량"
    ],
-   "views": 5370,
+   "views": 5462,
    "publishedAt": "2026-11-26",
    "channel": "1theK (원더케이)",
    "rawTitle": "[MV] Ireh(이레) _ So Good, Getting Better(좋아 좋아져)",
@@ -3312,7 +3012,7 @@
     "신나는",
     "청량"
    ],
-   "views": 5265,
+   "views": 5355,
    "publishedAt": "2026-11-25",
    "channel": "1theK (원더케이)",
    "rawTitle": "[MV] ClueAt(클루엣) _ Cozy Room With You",
@@ -3338,6 +3038,46 @@
    "rawTitle": "8TURN (에잇턴) - 'LEGGO' [Music Video]",
    "embedOk": true,
    "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "jSq3Goqfhfk",
+   "title": "MV Im Ga Young(임가영) _ Be Happier Than Me(나보다 더 잘 살아줘)",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/jSq3Goqfhfk/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 5117,
+   "publishedAt": "2026-11-28",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "[MV] Im Ga Young(임가영) _ Be Happier Than Me(나보다 더 잘 살아줘)",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "9ujlZ8nhPJ8",
+   "title": "MV SUNGTAE(POSTMEN)(성태(포스트맨)) _ The more you love(사랑하면 할수록)",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/9ujlZ8nhPJ8/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 3947,
+   "publishedAt": "2026-11-28",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "[MV] SUNGTAE(POSTMEN)(성태(포스트맨)) _ The more you love(사랑하면 할수록)",
+   "embedOk": true,
+   "embedCheck": "rss"
   },
   {
    "videoId": "g6-lbfBGP9w",
@@ -5201,7 +4941,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 17405483,
+   "views": 17406290,
    "publishedAt": "2023-03-30",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "VOID",
@@ -5296,7 +5036,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 7771391,
+   "views": 7771498,
    "publishedAt": "2019-08-29",
    "channel": "Tones And I - Topic",
    "rawTitle": "Johnny Run Away",
@@ -5353,7 +5093,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 6606131,
+   "views": 6606540,
    "publishedAt": "2023-03-30",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "BATTLE OF THE LARYNX",
@@ -5467,7 +5207,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 4595204,
+   "views": 4595447,
    "publishedAt": "2017-01-29",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "Soap",
@@ -5562,7 +5302,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 4055073,
+   "views": 4055239,
    "publishedAt": "2017-02-18",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "Carousel",
@@ -5600,7 +5340,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 3805737,
+   "views": 3805772,
    "publishedAt": "2019-09-05",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "Drama Club",
@@ -5752,7 +5492,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 1979147,
+   "views": 1979414,
    "publishedAt": "2022-03-17",
    "channel": "GAYLE - Topic",
    "rawTitle": "ur just horny",
@@ -5828,7 +5568,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 1341135,
+   "views": 1341140,
    "publishedAt": "2019-09-05",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "Wheels on the Bus",
@@ -5847,7 +5587,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 1260268,
+   "views": 1260278,
    "publishedAt": "2019-09-05",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "Strawberry Shortcake",
@@ -5923,7 +5663,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 884506,
+   "views": 884529,
    "publishedAt": "2019-09-05",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "Recess",
@@ -5942,7 +5682,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 798830,
+   "views": 798839,
    "publishedAt": "2019-09-05",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "Orange Juice",
@@ -5961,7 +5701,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 725081,
+   "views": 725118,
    "publishedAt": "2023-07-20",
    "channel": "GAYLE - Topic",
    "rawTitle": "butterflies",
@@ -5980,7 +5720,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 607811,
+   "views": 607831,
    "publishedAt": "2022-03-17",
    "channel": "GAYLE - Topic",
    "rawTitle": "luv starved",
@@ -5999,7 +5739,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 558764,
+   "views": 558770,
    "publishedAt": "2024-02-01",
    "channel": "Tones And I - Topic",
    "rawTitle": "Dreaming",
@@ -6018,7 +5758,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 441750,
+   "views": 441839,
    "publishedAt": "2023-03-30",
    "channel": "Tones And I - Topic",
    "rawTitle": "I Am Free",
@@ -6037,7 +5777,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 440788,
+   "views": 440850,
    "publishedAt": "2024-02-15",
    "channel": "Royal & the Serpent - Topic",
    "rawTitle": "kinda smacks",
@@ -6056,7 +5796,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 424682,
+   "views": 424696,
    "publishedAt": "2022-10-06",
    "channel": "GAYLE - Topic",
    "rawTitle": "ALEX",
@@ -6075,7 +5815,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 408940,
+   "views": 408970,
    "publishedAt": "2022-08-25",
    "channel": "GAYLE - Topic",
    "rawTitle": "god has a sense of humor",
@@ -6094,7 +5834,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 366916,
+   "views": 366923,
    "publishedAt": "2024-03-11",
    "channel": "Tones And I - Topic",
    "rawTitle": "I Get High",
@@ -6113,7 +5853,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 271646,
+   "views": 271649,
    "publishedAt": "2022-03-17",
    "channel": "GAYLE - Topic",
    "rawTitle": "sleeping with my friends",
@@ -6151,7 +5891,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 220042,
+   "views": 220050,
    "publishedAt": "2022-03-17",
    "channel": "GAYLE - Topic",
    "rawTitle": "e-z (feat. UPSAHL & Blu DeTiger)",
@@ -6190,7 +5930,7 @@
     "드라이브",
     "청량"
    ],
-   "views": 6019,
+   "views": 6590,
    "publishedAt": "2026-11-23",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "WELCOME TO VICE CITY🌴 Grand Theft Auto VI: THE ALBUM LISTENING PARTY💜",
@@ -6210,7 +5950,7 @@
     "드라이브",
     "청량"
    ],
-   "views": 4058,
+   "views": 4128,
    "publishedAt": "2026-11-22",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "Haeroiki (해로이키) - 평가절하의 그녀 (The Diminished Girl) [Music Video]",
@@ -6230,7 +5970,7 @@
     "드라이브",
     "청량"
    ],
-   "views": 3576,
+   "views": 3598,
    "publishedAt": "2026-11-21",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "[라이어 OST Part 1] ABOUT(어바웃) - Icarus",
@@ -6250,30 +5990,10 @@
     "드라이브",
     "청량"
    ],
-   "views": 3116,
+   "views": 3127,
    "publishedAt": "2026-11-24",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "아이묭 (aimyon) - Almost Lonely 가사 번역 뮤직비디오",
-   "embedOk": true,
-   "embedCheck": "rss"
-  },
-  {
-   "videoId": "JwrNmYZYQuM",
-   "title": "지금은 내일의 꿈 (Memory Room)",
-   "artist": "YNR",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/JwrNmYZYQuM/hqdefault.jpg",
-   "genre": "팝송",
-   "playlist": "최신 가요 · Warner",
-   "moods": [
-    "드라이브",
-    "청량"
-   ],
-   "views": 2543,
-   "publishedAt": "2026-11-21",
-   "channel": "워너뮤직코리아 (Warner Music Korea)",
-   "rawTitle": "이날(YNR) - 지금은 내일의 꿈 (Memory Room) [Lyric Video]",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -6290,10 +6010,30 @@
     "드라이브",
     "청량"
    ],
-   "views": 2510,
+   "views": 2593,
    "publishedAt": "2026-11-25",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "뎁트 - Earrings (Feat. Oh Yun) [Lyric Video]",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "JwrNmYZYQuM",
+   "title": "지금은 내일의 꿈 (Memory Room)",
+   "artist": "YNR",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/JwrNmYZYQuM/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "최신 가요 · Warner",
+   "moods": [
+    "드라이브",
+    "청량"
+   ],
+   "views": 2549,
+   "publishedAt": "2026-11-21",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "이날(YNR) - 지금은 내일의 꿈 (Memory Room) [Lyric Video]",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -6310,10 +6050,30 @@
     "드라이브",
     "청량"
    ],
-   "views": 2063,
+   "views": 2071,
    "publishedAt": "2026-11-23",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "Jaenax - donkyo [Music Video]",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "mFqlI-vTpZ4",
+   "title": "Perfect Man (Live from Green Room Sessions) 가사 번역 라이브",
+   "artist": "Teddy Swims",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/mFqlI-vTpZ4/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "최신 가요 · Warner",
+   "moods": [
+    "드라이브",
+    "청량"
+   ],
+   "views": 1795,
+   "publishedAt": "2026-11-26",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "테디 스윔스 (Teddy Swims) - Perfect Man (Live from Green Room Sessions) 가사 번역 라이브",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -6330,7 +6090,7 @@
     "드라이브",
     "청량"
    ],
-   "views": 1672,
+   "views": 1712,
    "publishedAt": "2026-11-27",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "와앙 마힏다 (크리스마스가)🎄❤️",
@@ -6350,30 +6110,10 @@
     "드라이브",
     "청량"
    ],
-   "views": 1638,
+   "views": 1646,
    "publishedAt": "2026-11-24",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "인생 노잼 시기 극복하는 법 댓글로 알려줘🥱",
-   "embedOk": true,
-   "embedCheck": "rss"
-  },
-  {
-   "videoId": "17zZTG8EZaA",
-   "title": "hiyin",
-   "artist": "Jaenax",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/17zZTG8EZaA/hqdefault.jpg",
-   "genre": "팝송",
-   "playlist": "최신 가요 · Warner",
-   "moods": [
-    "드라이브",
-    "청량"
-   ],
-   "views": 1553,
-   "publishedAt": "2026-11-23",
-   "channel": "워너뮤직코리아 (Warner Music Korea)",
-   "rawTitle": "Jaenax - hiyin [Music Video]",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -6390,10 +6130,30 @@
     "드라이브",
     "청량"
    ],
-   "views": 1472,
+   "views": 1595,
    "publishedAt": "2026-11-27",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "JUKINI (주키니) - 가장 좋은 크리스마스 (The Best Christmas Ever) [Lyric Video]",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "17zZTG8EZaA",
+   "title": "hiyin",
+   "artist": "Jaenax",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/17zZTG8EZaA/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "최신 가요 · Warner",
+   "moods": [
+    "드라이브",
+    "청량"
+   ],
+   "views": 1559,
+   "publishedAt": "2026-11-23",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "Jaenax - hiyin [Music Video]",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -6410,30 +6170,10 @@
     "드라이브",
     "청량"
    ],
-   "views": 1472,
+   "views": 1511,
    "publishedAt": "2026-11-27",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "한올 - 더 바랄 게 없어 [Music Video]",
-   "embedOk": true,
-   "embedCheck": "rss"
-  },
-  {
-   "videoId": "mFqlI-vTpZ4",
-   "title": "Perfect Man (Live from Green Room Sessions) 가사 번역 라이브",
-   "artist": "Teddy Swims",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/mFqlI-vTpZ4/hqdefault.jpg",
-   "genre": "팝송",
-   "playlist": "최신 가요 · Warner",
-   "moods": [
-    "드라이브",
-    "청량"
-   ],
-   "views": 1413,
-   "publishedAt": "2026-11-26",
-   "channel": "워너뮤직코리아 (Warner Music Korea)",
-   "rawTitle": "테디 스윔스 (Teddy Swims) - Perfect Man (Live from Green Room Sessions) 가사 번역 라이브",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -6450,7 +6190,7 @@
     "드라이브",
     "청량"
    ],
-   "views": 863,
+   "views": 936,
    "publishedAt": "2026-11-27",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "[라이어 OST Part 2] 우수현 - Limbo",
