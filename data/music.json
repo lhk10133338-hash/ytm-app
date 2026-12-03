@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-12-03T15:18:02+00:00",
- "count": 420,
+ "generatedAt": "2026-12-03T21:16:12+00:00",
+ "count": 460,
  "genres": [
   "K-POP",
   "발라드",
   "힙합·R&B",
   "팝송",
   "드라이브",
+  "OST",
   "로파이·집중"
  ],
  "sources": [
@@ -168,9 +169,9 @@
    "playlist": "최애 드라마 속 그 노래",
    "genre": "OST",
    "playlistId": "PLX3cI5NYkjAhDT1dpeflfbjOKTVrqNnLD",
-   "found": 0,
-   "added": 0,
-   "rejected": 0
+   "found": 40,
+   "added": 40,
+   "rejected": 8
   },
   {
    "key": "lofi-synthwave",
@@ -947,6 +948,25 @@
    "embedCheck": "player+oembed"
   },
   {
+   "videoId": "j_Z3_4aFQxQ",
+   "title": "ORIGAMI",
+   "artist": "SANTOS BRAVOS x &TEAM",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/j_Z3_4aFQxQ/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · HYBE",
+   "moods": [
+    "신나는"
+   ],
+   "views": 34964878,
+   "publishedAt": "2026-11-20",
+   "channel": "HYBE LABELS",
+   "rawTitle": "SANTOS BRAVOS x &TEAM - “ORIGAMI” OFFICIAL MV",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
    "videoId": "_Q8Jskeps9w",
    "title": "별별별 (See that?)",
    "artist": "NMIXX",
@@ -964,25 +984,6 @@
    "rawTitle": "NMIXX(엔믹스) “별별별 (See that?)” M/V",
    "embedOk": true,
    "embedCheck": "player+oembed"
-  },
-  {
-   "videoId": "j_Z3_4aFQxQ",
-   "title": "ORIGAMI",
-   "artist": "SANTOS BRAVOS x &TEAM",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/j_Z3_4aFQxQ/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "최신 K-POP · HYBE",
-   "moods": [
-    "신나는"
-   ],
-   "views": 34129681,
-   "publishedAt": "2026-11-20",
-   "channel": "HYBE LABELS",
-   "rawTitle": "SANTOS BRAVOS x &TEAM - “ORIGAMI” OFFICIAL MV",
-   "embedOk": true,
-   "embedCheck": "rss"
   },
   {
    "videoId": "Rrf8uQFvICE",
@@ -1056,7 +1057,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 28209731,
+   "views": 28229062,
    "publishedAt": "2026-11-09",
    "channel": "SMTOWN",
    "rawTitle": "NCT DREAM 엔시티 드림 'Boogie Woogie' MV",
@@ -1351,7 +1352,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 15526815,
+   "views": 15534967,
    "publishedAt": "2026-10-25",
    "channel": "SMTOWN",
    "rawTitle": "RIIZE 라이즈 'Insomnia' MV",
@@ -1370,7 +1371,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 14456283,
+   "views": 14456376,
    "publishedAt": "2026-02-08",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "2026 YG SPECIAL AUDITION : GO! DEBUT",
@@ -1428,7 +1429,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 12664842,
+   "views": 12664854,
    "publishedAt": "2025-08-17",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "TREASURE & BABYMONSTER | YG ANNOUNCEMENT",
@@ -1506,7 +1507,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 11206094,
+   "views": 11206134,
    "publishedAt": "2026-02-12",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "2026 YG SPECIAL AUDITION : GO! DEBUT #2",
@@ -1545,7 +1546,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 10473370,
+   "views": 10473456,
    "publishedAt": "2026-03-03",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "2026 YG PLAN | YG ANNOUNCEMENT",
@@ -1622,7 +1623,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 7454233,
+   "views": 7454243,
    "publishedAt": "2026-01-05",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "2025-26 TREASURE TOUR [PULSE ON] - SPOT VIDEO",
@@ -1641,10 +1642,29 @@
    "moods": [
     "신나는"
    ],
-   "views": 7250724,
+   "views": 7251186,
    "publishedAt": "2026-04-29",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "BABYMONSTER, TREASURE, AND UPCOMING ROOKIES | YG ANNOUNCEMENT",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "wWvcqdz_jgE",
+   "title": "Waking Up The City",
+   "artist": "EXO-KASE",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/wWvcqdz_jgE/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · SMTOWN",
+   "moods": [
+    "신나는"
+   ],
+   "views": 6713424,
+   "publishedAt": "2026-12-01",
+   "channel": "SMTOWN",
+   "rawTitle": "EXO-KASE 엑소-카이세훈 'Waking Up The City' MV",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -1679,7 +1699,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 5969917,
+   "views": 5970177,
    "publishedAt": "2026-03-13",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "TREASURE - 2025-26 TOUR [PULSE ON] IN OSAKA ‘쾌지나 칭칭 + VolKno' LIVE PERFORMANCE",
@@ -1698,7 +1718,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 5909907,
+   "views": 5910273,
    "publishedAt": "2026-02-27",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "TREASURE - 2025-26 TOUR [PULSE ON] IN KANAGAWA ‘KING KONG’ JP Ver. LIVE PERFORMANCE",
@@ -1717,7 +1737,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 5791818,
+   "views": 5792279,
    "publishedAt": "2026-02-20",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "TREASURE - 2025-26 TOUR [PULSE ON] IN KANAGAWA ‘음 (MMM)’ JP Ver. LIVE PERFORMANCE",
@@ -1725,21 +1745,21 @@
    "embedCheck": "rss"
   },
   {
-   "videoId": "wWvcqdz_jgE",
-   "title": "Waking Up The City",
-   "artist": "EXO-KASE",
+   "videoId": "QrxDetnioXA",
+   "title": "BOY",
+   "artist": "NAYEON",
    "duration": "3:30",
    "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/wWvcqdz_jgE/hqdefault.jpg",
+   "thumbnail": "https://i.ytimg.com/vi/QrxDetnioXA/hqdefault.jpg",
    "genre": "K-POP",
-   "playlist": "최신 K-POP · SMTOWN",
+   "playlist": "최신 K-POP · JYP",
    "moods": [
     "신나는"
    ],
-   "views": 5631253,
-   "publishedAt": "2026-12-01",
-   "channel": "SMTOWN",
-   "rawTitle": "EXO-KASE 엑소-카이세훈 'Waking Up The City' MV",
+   "views": 5649639,
+   "publishedAt": "2026-11-26",
+   "channel": "JYP Entertainment",
+   "rawTitle": "NAYEON “BOY” M/V",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -1763,21 +1783,21 @@
    "embedCheck": "player+oembed"
   },
   {
-   "videoId": "QrxDetnioXA",
-   "title": "BOY",
-   "artist": "NAYEON",
+   "videoId": "AE8HrVUTqaU",
+   "title": "Jolly Jolly",
+   "artist": "NiziU",
    "duration": "3:30",
    "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/QrxDetnioXA/hqdefault.jpg",
+   "thumbnail": "https://i.ytimg.com/vi/AE8HrVUTqaU/hqdefault.jpg",
    "genre": "K-POP",
    "playlist": "최신 K-POP · JYP",
    "moods": [
     "신나는"
    ],
-   "views": 5496293,
-   "publishedAt": "2026-11-26",
+   "views": 5550197,
+   "publishedAt": "2026-12-01",
    "channel": "JYP Entertainment",
-   "rawTitle": "NAYEON “BOY” M/V",
+   "rawTitle": "NiziU(니쥬) \"Jolly Jolly\" M/V",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -1813,29 +1833,10 @@
    "moods": [
     "신나는"
    ],
-   "views": 5293712,
+   "views": 5294262,
    "publishedAt": "2026-10-26",
    "channel": "SMTOWN",
    "rawTitle": "XIAOJUN 샤오쥔 'Hey, Somebody (English Ver.)' MV",
-   "embedOk": true,
-   "embedCheck": "rss"
-  },
-  {
-   "videoId": "AE8HrVUTqaU",
-   "title": "Jolly Jolly",
-   "artist": "NiziU",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/AE8HrVUTqaU/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "최신 K-POP · JYP",
-   "moods": [
-    "신나는"
-   ],
-   "views": 4996620,
-   "publishedAt": "2026-12-01",
-   "channel": "JYP Entertainment",
-   "rawTitle": "NiziU(니쥬) \"Jolly Jolly\" M/V",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -2255,7 +2256,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 2073671,
+   "views": 2083205,
    "publishedAt": "2026-11-20",
    "channel": "HYBE LABELS",
    "rawTitle": "The Wildcard Club 'Click Flick' Official MV  |  AmaLee, Dokibird, ironmouse, Rin Penrose",
@@ -2294,7 +2295,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 1831113,
+   "views": 1913568,
    "publishedAt": "2026-11-30",
    "channel": "SMTOWN",
    "rawTitle": "PLAVE X RIIZE 'Lowkey' MV",
@@ -2321,25 +2322,6 @@
    "embedCheck": "player+oembed"
   },
   {
-   "videoId": "Ts8HTHBRxvw",
-   "title": "Cheetah",
-   "artist": "Red Velvet - IRENE & SEULGI",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/Ts8HTHBRxvw/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "최신 K-POP · SMTOWN",
-   "moods": [
-    "신나는"
-   ],
-   "views": 1769559,
-   "publishedAt": "2026-11-03",
-   "channel": "SMTOWN",
-   "rawTitle": "Red Velvet - IRENE & SEULGI 'Cheetah' MV",
-   "embedOk": true,
-   "embedCheck": "rss"
-  },
-  {
    "videoId": "facbcD1b2B4",
    "title": "Unspecial",
    "artist": "TAEYEON",
@@ -2351,10 +2333,29 @@
    "moods": [
     "신나는"
    ],
-   "views": 1726995,
+   "views": 1812487,
    "publishedAt": "2026-11-30",
    "channel": "SMTOWN",
    "rawTitle": "TAEYEON 태연 'Unspecial' MV",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "Ts8HTHBRxvw",
+   "title": "Cheetah",
+   "artist": "Red Velvet - IRENE & SEULGI",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/Ts8HTHBRxvw/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · SMTOWN",
+   "moods": [
+    "신나는"
+   ],
+   "views": 1772234,
+   "publishedAt": "2026-11-03",
+   "channel": "SMTOWN",
+   "rawTitle": "Red Velvet - IRENE & SEULGI 'Cheetah' MV",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -2485,7 +2486,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 1056695,
+   "views": 1107544,
    "publishedAt": "2026-11-30",
    "channel": "HYBE LABELS",
    "rawTitle": "TXT (투모로우바이투게더) ‘Sweet Dreams’ Official MV",
@@ -2504,7 +2505,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 1007932,
+   "views": 1013891,
    "publishedAt": "2026-08-10",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "2026 YG GLOBAL AUDITION",
@@ -2678,7 +2679,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 306886,
+   "views": 307967,
    "publishedAt": "2026-11-24",
    "channel": "HYBE LABELS",
    "rawTitle": "[2026 BIGHIT MUSIC GLOBAL AUDITION] 🌟 Message From #CORTIS",
@@ -2797,7 +2798,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 195553,
+   "views": 196526,
    "publishedAt": "2026-11-16",
    "channel": "HYBE LABELS",
    "rawTitle": "TXT (투모로우바이투게더) ‘Angel Bite’ Official MV",
@@ -2874,7 +2875,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 166767,
+   "views": 167422,
    "publishedAt": "2026-11-19",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "[Playlist] 고작 이별하기 위해 널 사랑한 건 아닌데 (Singing My Blues)",
@@ -2933,7 +2934,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 153965,
+   "views": 155751,
    "publishedAt": "2026-11-26",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "[Playlist] 힙합은 기세다. YG HIPHOP ARCHIVE | 1997-2026",
@@ -2952,7 +2953,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 150488,
+   "views": 150837,
    "publishedAt": "2026-11-13",
    "channel": "HYBE LABELS",
    "rawTitle": "#ENHYPEN (#엔하이픈) 'I Want You' Official MV",
@@ -2971,10 +2972,30 @@
    "moods": [
     "신나는"
    ],
-   "views": 142748,
+   "views": 142826,
    "publishedAt": "2026-11-20",
    "channel": "JYP Entertainment",
    "rawTitle": "NAYEON \"BABY ANGEL\" M/V",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "qSufWayh8dQ",
+   "title": "MV One Half(이분의일) _ DDAOMDDAOM(따옴따옴)",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/qSufWayh8dQ/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 132303,
+   "publishedAt": "2026-12-01",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "[MV] One Half(이분의일) _ DDAOMDDAOM(따옴따옴)",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -2999,26 +3020,6 @@
    "embedCheck": "player+oembed"
   },
   {
-   "videoId": "qSufWayh8dQ",
-   "title": "MV One Half(이분의일) _ DDAOMDDAOM(따옴따옴)",
-   "artist": "Various Artists",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/qSufWayh8dQ/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "최신 K-POP · 1theK",
-   "moods": [
-    "신나는",
-    "청량"
-   ],
-   "views": 124751,
-   "publishedAt": "2026-12-01",
-   "channel": "1theK (원더케이)",
-   "rawTitle": "[MV] One Half(이분의일) _ DDAOMDDAOM(따옴따옴)",
-   "embedOk": true,
-   "embedCheck": "rss"
-  },
-  {
    "videoId": "HPJVkdS5Svs",
    "title": "MV TNAGR (티네이저) _ Ballin'",
    "artist": "Various Artists",
@@ -3031,7 +3032,7 @@
     "신나는",
     "청량"
    ],
-   "views": 70419,
+   "views": 87326,
    "publishedAt": "2026-12-02",
    "channel": "1theK (원더케이)",
    "rawTitle": "[MV] TNAGR (티네이저) _ Ballin'",
@@ -3050,7 +3051,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 65205,
+   "views": 65387,
    "publishedAt": "2026-11-24",
    "channel": "JYP Entertainment",
    "rawTitle": "우정으로 지키는 나무 l NEXZ l \"우리 오늘부터 1일!\" 열정 만렙 신입들의 우당탕탕 클럽 적응기",
@@ -3109,7 +3110,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 37943,
+   "views": 38026,
    "publishedAt": "2026-11-24",
    "channel": "SMTOWN",
    "rawTitle": "SMTOWN RUN CLUB 26 | Recap Video",
@@ -3148,7 +3149,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 17619,
+   "views": 18623,
    "publishedAt": "2026-12-02",
    "channel": "SMTOWN",
    "rawTitle": "2027 SM GLOBAL AUDITION",
@@ -3188,7 +3189,7 @@
     "신나는",
     "청량"
    ],
-   "views": 14197,
+   "views": 14535,
    "publishedAt": "2026-11-29",
    "channel": "1theK (원더케이)",
    "rawTitle": "[MV] Yeon Seo(연서) _ Love vs. Effort(노력과 사랑은 반비례)",
@@ -3208,7 +3209,7 @@
     "신나는",
     "청량"
    ],
-   "views": 14079,
+   "views": 14194,
    "publishedAt": "2026-11-29",
    "channel": "1theK (원더케이)",
    "rawTitle": "[MV] KIM JAE WON(김재원(Kimis06)) _ Line1(1호선)",
@@ -3228,10 +3229,50 @@
     "신나는",
     "청량"
    ],
-   "views": 11688,
+   "views": 11922,
    "publishedAt": "2026-11-30",
    "channel": "1theK (원더케이)",
    "rawTitle": "[MV] YongHoon(용훈 (ONEWE)) _ Always(늘)",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "or6bhV-f34Q",
+   "title": "MV LATENCY(레이턴시) _ STUPID",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/or6bhV-f34Q/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 10737,
+   "publishedAt": "2026-12-03",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "[MV] LATENCY(레이턴시) _ STUPID",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "KPasSkhy5ZM",
+   "title": "MV YEONJEONG(연정) _ Dancing In Love(사랑에 춤추고)",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/KPasSkhy5ZM/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 8694,
+   "publishedAt": "2026-12-03",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "[MV] YEONJEONG(연정) _ Dancing In Love(사랑에 춤추고)",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -3268,30 +3309,10 @@
     "신나는",
     "청량"
    ],
-   "views": 6736,
+   "views": 6812,
    "publishedAt": "2026-11-30",
    "channel": "1theK (원더케이)",
    "rawTitle": "[MV] Dosie(도시) _ Hurts More Now(왜 이제 와서 더 아픈 건데)",
-   "embedOk": true,
-   "embedCheck": "rss"
-  },
-  {
-   "videoId": "KPasSkhy5ZM",
-   "title": "MV YEONJEONG(연정) _ Dancing In Love(사랑에 춤추고)",
-   "artist": "Various Artists",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/KPasSkhy5ZM/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "최신 K-POP · 1theK",
-   "moods": [
-    "신나는",
-    "청량"
-   ],
-   "views": 6369,
-   "publishedAt": "2026-12-03",
-   "channel": "1theK (원더케이)",
-   "rawTitle": "[MV] YEONJEONG(연정) _ Dancing In Love(사랑에 춤추고)",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -3328,10 +3349,30 @@
     "신나는",
     "청량"
    ],
-   "views": 4845,
+   "views": 5010,
    "publishedAt": "2026-11-30",
    "channel": "1theK (원더케이)",
    "rawTitle": "[MV] MIGYO(미교)_이 사랑",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "LGCIyQ2FemA",
+   "title": "MV leeboram(이보람) _ A Starless Night(별이 뜨지 않은 밤)",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/LGCIyQ2FemA/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 4818,
+   "publishedAt": "2026-12-03",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "[MV] leeboram(이보람) _ A Starless Night(별이 뜨지 않은 밤)",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -3374,46 +3415,6 @@
    "rawTitle": "한서인 - 시간을 지나 [Music Video]",
    "embedOk": true,
    "embedCheck": "player+oembed"
-  },
-  {
-   "videoId": "or6bhV-f34Q",
-   "title": "MV LATENCY(레이턴시) _ STUPID",
-   "artist": "Various Artists",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/or6bhV-f34Q/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "최신 K-POP · 1theK",
-   "moods": [
-    "신나는",
-    "청량"
-   ],
-   "views": 3619,
-   "publishedAt": "2026-12-03",
-   "channel": "1theK (원더케이)",
-   "rawTitle": "[MV] LATENCY(레이턴시) _ STUPID",
-   "embedOk": true,
-   "embedCheck": "rss"
-  },
-  {
-   "videoId": "LGCIyQ2FemA",
-   "title": "MV leeboram(이보람) _ A Starless Night(별이 뜨지 않은 밤)",
-   "artist": "Various Artists",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/LGCIyQ2FemA/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "최신 K-POP · 1theK",
-   "moods": [
-    "신나는",
-    "청량"
-   ],
-   "views": 3400,
-   "publishedAt": "2026-12-03",
-   "channel": "1theK (원더케이)",
-   "rawTitle": "[MV] leeboram(이보람) _ A Starless Night(별이 뜨지 않은 밤)",
-   "embedOk": true,
-   "embedCheck": "rss"
   },
   {
    "videoId": "JsT445NqkMk",
@@ -3528,7 +3529,7 @@
     "신나는",
     "청량"
    ],
-   "views": 1743,
+   "views": 1881,
    "publishedAt": "2026-12-02",
    "channel": "1theK (원더케이)",
    "rawTitle": "[COMEBACK LINE-UP] ✨12월 컴백 라인업✨| December – Part 1",
@@ -5257,7 +5258,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 17434688,
+   "views": 17436506,
    "publishedAt": "2023-03-30",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "VOID",
@@ -5352,7 +5353,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 7773755,
+   "views": 7773852,
    "publishedAt": "2019-08-29",
    "channel": "Tones And I - Topic",
    "rawTitle": "Johnny Run Away",
@@ -5409,7 +5410,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 6618463,
+   "views": 6619167,
    "publishedAt": "2023-03-30",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "BATTLE OF THE LARYNX",
@@ -5523,7 +5524,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 4603434,
+   "views": 4603976,
    "publishedAt": "2017-01-29",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "Soap",
@@ -5618,7 +5619,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 4061058,
+   "views": 4061402,
    "publishedAt": "2017-02-18",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "Carousel",
@@ -5656,7 +5657,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 3807456,
+   "views": 3807560,
    "publishedAt": "2019-09-05",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "Drama Club",
@@ -5808,7 +5809,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 1983122,
+   "views": 1983393,
    "publishedAt": "2022-03-17",
    "channel": "GAYLE - Topic",
    "rawTitle": "ur just horny",
@@ -5884,7 +5885,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 1341729,
+   "views": 1341755,
    "publishedAt": "2019-09-05",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "Wheels on the Bus",
@@ -5903,7 +5904,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 1260672,
+   "views": 1260691,
    "publishedAt": "2019-09-05",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "Strawberry Shortcake",
@@ -5979,7 +5980,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 885380,
+   "views": 885422,
    "publishedAt": "2019-09-05",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "Recess",
@@ -5998,7 +5999,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 799082,
+   "views": 799108,
    "publishedAt": "2019-09-05",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "Orange Juice",
@@ -6017,7 +6018,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 725880,
+   "views": 725912,
    "publishedAt": "2023-07-20",
    "channel": "GAYLE - Topic",
    "rawTitle": "butterflies",
@@ -6036,7 +6037,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 608343,
+   "views": 608370,
    "publishedAt": "2022-03-17",
    "channel": "GAYLE - Topic",
    "rawTitle": "luv starved",
@@ -6055,7 +6056,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 558934,
+   "views": 558949,
    "publishedAt": "2024-02-01",
    "channel": "Tones And I - Topic",
    "rawTitle": "Dreaming",
@@ -6074,7 +6075,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 443677,
+   "views": 443751,
    "publishedAt": "2023-03-30",
    "channel": "Tones And I - Topic",
    "rawTitle": "I Am Free",
@@ -6093,7 +6094,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 442960,
+   "views": 443126,
    "publishedAt": "2024-02-15",
    "channel": "Royal & the Serpent - Topic",
    "rawTitle": "kinda smacks",
@@ -6112,7 +6113,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 425008,
+   "views": 425021,
    "publishedAt": "2022-10-06",
    "channel": "GAYLE - Topic",
    "rawTitle": "ALEX",
@@ -6131,7 +6132,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 409496,
+   "views": 409524,
    "publishedAt": "2022-08-25",
    "channel": "GAYLE - Topic",
    "rawTitle": "god has a sense of humor",
@@ -6150,7 +6151,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 366989,
+   "views": 366991,
    "publishedAt": "2024-03-11",
    "channel": "Tones And I - Topic",
    "rawTitle": "I Get High",
@@ -6169,7 +6170,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 271838,
+   "views": 271845,
    "publishedAt": "2022-03-17",
    "channel": "GAYLE - Topic",
    "rawTitle": "sleeping with my friends",
@@ -6207,7 +6208,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 220243,
+   "views": 220255,
    "publishedAt": "2022-03-17",
    "channel": "GAYLE - Topic",
    "rawTitle": "e-z (feat. UPSAHL & Blu DeTiger)",
@@ -6246,7 +6247,7 @@
     "드라이브",
     "청량"
    ],
-   "views": 5862,
+   "views": 6111,
    "publishedAt": "2026-12-02",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "정서주 Digital Single ’꿈에‘ OUT NOW☁️",
@@ -6266,7 +6267,7 @@
     "드라이브",
     "청량"
    ],
-   "views": 3507,
+   "views": 3601,
    "publishedAt": "2026-12-01",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "따따블 - UNSUNG HERO (Feat. 유세윤) Official M/V",
@@ -6274,22 +6275,22 @@
    "embedCheck": "rss"
   },
   {
-   "videoId": "T5tuBsEet8I",
-   "title": "12월의 시작은 콜플 캐롤과 함께",
+   "videoId": "gRRbYQ9-SCM",
+   "title": "목소리가 왜 이리 솜사탕이야",
    "artist": "Various Artists",
    "duration": "3:30",
    "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/T5tuBsEet8I/hqdefault.jpg",
+   "thumbnail": "https://i.ytimg.com/vi/gRRbYQ9-SCM/hqdefault.jpg",
    "genre": "팝송",
    "playlist": "최신 가요 · Warner",
    "moods": [
     "드라이브",
     "청량"
    ],
-   "views": 2384,
-   "publishedAt": "2026-12-01",
+   "views": 2443,
+   "publishedAt": "2026-12-03",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
-   "rawTitle": "12월의 시작은 콜플 캐롤과 함께🎄✨",
+   "rawTitle": "목소리가 왜 이리 솜사탕이야☁️🤎",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -6306,10 +6307,30 @@
     "드라이브",
     "청량"
    ],
-   "views": 2367,
+   "views": 2407,
    "publishedAt": "2026-11-27",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "JUKINI (주키니) - 가장 좋은 크리스마스 (The Best Christmas Ever) [Lyric Video]",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "T5tuBsEet8I",
+   "title": "12월의 시작은 콜플 캐롤과 함께",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/T5tuBsEet8I/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "최신 가요 · Warner",
+   "moods": [
+    "드라이브",
+    "청량"
+   ],
+   "views": 2397,
+   "publishedAt": "2026-12-01",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "12월의 시작은 콜플 캐롤과 함께🎄✨",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -6326,7 +6347,7 @@
     "드라이브",
     "청량"
    ],
-   "views": 1932,
+   "views": 1933,
    "publishedAt": "2026-12-01",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "아닌 건 멈추는 용기, 그게 비록 식장 문 앞이래도💍💔",
@@ -6346,7 +6367,7 @@
     "드라이브",
     "청량"
    ],
-   "views": 1872,
+   "views": 1913,
    "publishedAt": "2026-11-30",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "명곡 파티인 [Grand Theft Auto VI: THE ALBUM] 중 여러분의 최애 트랙은?",
@@ -6366,7 +6387,7 @@
     "드라이브",
     "청량"
    ],
-   "views": 1315,
+   "views": 1633,
    "publishedAt": "2026-12-03",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "Achii (에이치) - Sally [Music Video]",
@@ -6386,30 +6407,10 @@
     "드라이브",
     "청량"
    ],
-   "views": 1187,
+   "views": 1197,
    "publishedAt": "2026-11-27",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "[라이어 OST Part 2] 우수현 - Limbo",
-   "embedOk": true,
-   "embedCheck": "rss"
-  },
-  {
-   "videoId": "gRRbYQ9-SCM",
-   "title": "목소리가 왜 이리 솜사탕이야",
-   "artist": "Various Artists",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/gRRbYQ9-SCM/hqdefault.jpg",
-   "genre": "팝송",
-   "playlist": "최신 가요 · Warner",
-   "moods": [
-    "드라이브",
-    "청량"
-   ],
-   "views": 1160,
-   "publishedAt": "2026-12-03",
-   "channel": "워너뮤직코리아 (Warner Music Korea)",
-   "rawTitle": "목소리가 왜 이리 솜사탕이야☁️🤎",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -6426,7 +6427,7 @@
     "드라이브",
     "청량"
    ],
-   "views": 1094,
+   "views": 1102,
    "publishedAt": "2026-12-02",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "워뮤코에 인사하러 온 라이언 피터 머피❤️",
@@ -6446,7 +6447,7 @@
     "드라이브",
     "청량"
    ],
-   "views": 660,
+   "views": 1020,
    "publishedAt": "2026-12-03",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "돈 톨리버 (Don Toliver) - Party With The Boys 가사 번역 뮤직비디오",
@@ -7345,6 +7346,806 @@
    "publishedAt": "",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "채루아(CHAE LUA) - 장마(JANGMA) (Feat. 수연이(Soo-Yeony), 7uly Seven) [Lyric Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "JTaqtvWnFUs",
+   "title": "Broken Parts (나의 해피엔드 OST)",
+   "artist": "KIMMUSEUM",
+   "duration": "3:01",
+   "durationSec": 181,
+   "thumbnail": "https://i.ytimg.com/vi/JTaqtvWnFUs/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "김뮤지엄 (KIMMUSEUM) - Broken Parts (나의 해피엔드 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "Q-xF-85rASM",
+   "title": "Burning (신성한, 이혼 OST)",
+   "artist": "수안 (퍼플키스)",
+   "duration": "3:11",
+   "durationSec": 191,
+   "thumbnail": "https://i.ytimg.com/vi/Q-xF-85rASM/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "수안 (퍼플키스) - Burning (신성한, 이혼 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "rosOqmL1Q-U",
+   "title": "Can you feel my love (주류일절 OST)",
+   "artist": "원도현",
+   "duration": "3:37",
+   "durationSec": 217,
+   "thumbnail": "https://i.ytimg.com/vi/rosOqmL1Q-U/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "원도현 - Can you feel my love (주류일절 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "hHCqWj0pV0g",
+   "title": "Come Alive (기적의 형제 OST)",
+   "artist": "TAEWOO",
+   "duration": "4:32",
+   "durationSec": 272,
+   "thumbnail": "https://i.ytimg.com/vi/hHCqWj0pV0g/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "태우(TAEWOO) - Come Alive (기적의 형제 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "g6zV_XD8nRk",
+   "title": "Eyes On You (나의 X같은 스무살 OST)",
+   "artist": "루다",
+   "duration": "3:49",
+   "durationSec": 229,
+   "thumbnail": "https://i.ytimg.com/vi/g6zV_XD8nRk/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "루다 - Eyes On You (나의 X같은 스무살 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "F9rlspqH-Mo",
+   "title": "Falling Down (주류일절 OST)",
+   "artist": "Roshin",
+   "duration": "3:07",
+   "durationSec": 187,
+   "thumbnail": "https://i.ytimg.com/vi/F9rlspqH-Mo/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "로신 (Roshin) - Falling Down (주류일절 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "ksbIL5N6PFQ",
+   "title": "History and Mystery (기적의 형제 OST)",
+   "artist": "Ra.L",
+   "duration": "3:50",
+   "durationSec": 230,
+   "thumbnail": "https://i.ytimg.com/vi/ksbIL5N6PFQ/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "라엘 (Ra.L) - History and Mystery (기적의 형제 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "6Mhm3laEI0M",
+   "title": "I AM (주류일절 OST)",
+   "artist": "박민규",
+   "duration": "3:36",
+   "durationSec": 216,
+   "thumbnail": "https://i.ytimg.com/vi/6Mhm3laEI0M/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "박민규 - I AM (주류일절 OST) [Lyric Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "6vkNSr2ZMLU",
+   "title": "I Don’t Know (순정복서 OST)",
+   "artist": "샘 카터",
+   "duration": "3:28",
+   "durationSec": 208,
+   "thumbnail": "https://i.ytimg.com/vi/6vkNSr2ZMLU/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "샘 카터 - I Don’t Know (순정복서 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "KkCNhey5-nw",
+   "title": "In Some Dreams (나의 해피엔드 OST)",
+   "artist": "수안 (퍼플키스)",
+   "duration": "2:26",
+   "durationSec": 146,
+   "thumbnail": "https://i.ytimg.com/vi/KkCNhey5-nw/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "수안 (퍼플키스) - In Some Dreams (나의 해피엔드 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "jNII9e0YV2k",
+   "title": "LEAD (조선변호사 오리지널 사운드 트랙 2)",
+   "artist": "난아진",
+   "duration": "3:17",
+   "durationSec": 197,
+   "thumbnail": "https://i.ytimg.com/vi/jNII9e0YV2k/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "난아진 - LEAD (조선변호사 오리지널 사운드 트랙 2) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "Ew7ySIo1ULk",
+   "title": "Latte Latte (꼭두의 계절 OST)",
+   "artist": "Weeekly",
+   "duration": "3:19",
+   "durationSec": 199,
+   "thumbnail": "https://i.ytimg.com/vi/Ew7ySIo1ULk/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "지한 (Weeekly) - Latte Latte (꼭두의 계절 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "-rHlCfzWfv8",
+   "title": "Say Again (기적의 형제 OST)",
+   "artist": "더 베인",
+   "duration": "3:17",
+   "durationSec": 197,
+   "thumbnail": "https://i.ytimg.com/vi/-rHlCfzWfv8/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "더 베인 - Say Again (기적의 형제 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "iG-rKkWcIhY",
+   "title": "Shadow Love (사랑의 이해 OST)",
+   "artist": "LAS",
+   "duration": "3:55",
+   "durationSec": 235,
+   "thumbnail": "https://i.ytimg.com/vi/iG-rKkWcIhY/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "LAS (라스) - Shadow Love (사랑의 이해 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "9n8bzgKLGRE",
+   "title": "Slow it down (신성한, 이혼 OST)",
+   "artist": "Yein",
+   "duration": "3:38",
+   "durationSec": 218,
+   "thumbnail": "https://i.ytimg.com/vi/9n8bzgKLGRE/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "정예인 (Yein) - Slow it down (신성한, 이혼 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "bFVRjT_VPhA",
+   "title": "Still Fighting (기적의 형제 OST)",
+   "artist": "LUCY",
+   "duration": "3:38",
+   "durationSec": 218,
+   "thumbnail": "https://i.ytimg.com/vi/bFVRjT_VPhA/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "LUCY - Still Fighting (기적의 형제 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "qmlIz3hRk08",
+   "title": "Take A Rest (나의 해피엔드 OST)",
+   "artist": "O.WHEN",
+   "duration": "3:36",
+   "durationSec": 216,
+   "thumbnail": "https://i.ytimg.com/vi/qmlIz3hRk08/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "오왠 (O.WHEN) - Take A Rest (나의 해피엔드 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "o9Nxbi0SExQ",
+   "title": "Tolerance (신성한, 이혼 OST)",
+   "artist": "AnTasWell (), VVON",
+   "duration": "3:10",
+   "durationSec": 190,
+   "thumbnail": "https://i.ytimg.com/vi/o9Nxbi0SExQ/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "AnTasWell (앤타스웰), VVON (본) - Tolerance (신성한, 이혼 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "T4_UA5KRVLI",
+   "title": "Venom (기적의 형제 OST)",
+   "artist": "임윤성",
+   "duration": "3:41",
+   "durationSec": 221,
+   "thumbnail": "https://i.ytimg.com/vi/T4_UA5KRVLI/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "임윤성 - Venom (기적의 형제 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "xo_eMqdHcgA",
+   "title": "그대 없는 나는 (나의 해피엔드 OST)",
+   "artist": "ALEPH",
+   "duration": "3:39",
+   "durationSec": 219,
+   "thumbnail": "https://i.ytimg.com/vi/xo_eMqdHcgA/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "알레프 (ALEPH) - 그대 없는 나는 (나의 해피엔드 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "EbI6yr1fbHg",
+   "title": "그대와 그대 향기가 (나의 X같은 스무살 OST)",
+   "artist": "다원",
+   "duration": "3:52",
+   "durationSec": 232,
+   "thumbnail": "https://i.ytimg.com/vi/EbI6yr1fbHg/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "다원 - 그대와 그대 향기가 (나의 X같은 스무살 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "IlavFAuzmXw",
+   "title": "낙원 (순정복서 OST)",
+   "artist": "보라 (체리블렛)",
+   "duration": "3:28",
+   "durationSec": 208,
+   "thumbnail": "https://i.ytimg.com/vi/IlavFAuzmXw/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "보라 (체리블렛) - 낙원 (순정복서 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "DwJrlDTjUVk",
+   "title": "낮에 뜨는 달",
+   "artist": "안예은",
+   "duration": "3:49",
+   "durationSec": 229,
+   "thumbnail": "https://i.ytimg.com/vi/DwJrlDTjUVk/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "TOON STUDIO",
+   "rawTitle": "[최초 공개] 안예은 - 낮에 뜨는 달 M/V",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "aBGy0qYpBKc",
+   "title": "내가 너를 사랑하는 이유 (순정복서 OST)",
+   "artist": "CHEEZE",
+   "duration": "3:45",
+   "durationSec": 225,
+   "thumbnail": "https://i.ytimg.com/vi/aBGy0qYpBKc/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "CHEEZE (치즈) - 내가 너를 사랑하는 이유 (순정복서 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "UAvIR3wXQ_k",
+   "title": "네 편이 되줄게 (나의 X같은 스무살 OST)",
+   "artist": "연호",
+   "duration": "4:11",
+   "durationSec": 251,
+   "thumbnail": "https://i.ytimg.com/vi/UAvIR3wXQ_k/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "연호 - 네 편이 되줄게 (나의 X같은 스무살 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "urS1REzHlZ8",
+   "title": "다시 사랑할 수 있게 (나쁜엄마 OST Part.4)",
+   "artist": "멜로망스",
+   "duration": "3:49",
+   "durationSec": 229,
+   "thumbnail": "https://i.ytimg.com/vi/urS1REzHlZ8/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "멜로망스 - 다시 사랑할 수 있게 (나쁜엄마 OST Part.4) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "nu-pVkwWl1w",
+   "title": "둘만의 비밀로 (오늘도 사랑스럽개 OST)",
+   "artist": "멜로망스",
+   "duration": "3:13",
+   "durationSec": 193,
+   "thumbnail": "https://i.ytimg.com/vi/nu-pVkwWl1w/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "멜로망스 - 둘만의 비밀로 (오늘도 사랑스럽개 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "gxAYD5N47KI",
+   "title": "멀리 (신성한, 이혼 OST)",
+   "artist": "선우정아",
+   "duration": "3:26",
+   "durationSec": 206,
+   "thumbnail": "https://i.ytimg.com/vi/gxAYD5N47KI/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "선우정아 - 멀리 (신성한, 이혼 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "Ks3PCYVYoqs",
+   "title": "불러도 (주류일절 OST)",
+   "artist": "레이노얼",
+   "duration": "3:44",
+   "durationSec": 224,
+   "thumbnail": "https://i.ytimg.com/vi/Ks3PCYVYoqs/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "레이노얼 - 불러도 (주류일절 OST) [Lyric Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "xfSrjqbaUSo",
+   "title": "비밀 (꼭두의 계절 OST)",
+   "artist": "한동근",
+   "duration": "4:09",
+   "durationSec": 249,
+   "thumbnail": "https://i.ytimg.com/vi/xfSrjqbaUSo/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "한동근 - 비밀 (꼭두의 계절 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "5Ww-GfXPlYM",
+   "title": "사랑을 말해요 (나쁜엄마 OST Part.6)",
+   "artist": "이문세",
+   "duration": "3:38",
+   "durationSec": 218,
+   "thumbnail": "https://i.ytimg.com/vi/5Ww-GfXPlYM/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "이문세 - 사랑을 말해요 (나쁜엄마 OST Part.6) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "qWJfgyROX5Q",
+   "title": "색칠해줘 (신성한, 이혼 OST)",
+   "artist": "Summer",
+   "duration": "3:12",
+   "durationSec": 192,
+   "thumbnail": "https://i.ytimg.com/vi/qWJfgyROX5Q/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "썸머 (Summer) - 색칠해줘 (신성한, 이혼 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "Bh600PjhIdU",
+   "title": "스무번 스무살 (나의 X같은 스무살 OST)",
+   "artist": "박진주",
+   "duration": "3:52",
+   "durationSec": 232,
+   "thumbnail": "https://i.ytimg.com/vi/Bh600PjhIdU/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "박진주 - 스무번 스무살 (나의 X같은 스무살 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "FQO07-wBO70",
+   "title": "안아줄게 (주류일절 OST)",
+   "artist": "아리",
+   "duration": "3:01",
+   "durationSec": 181,
+   "thumbnail": "https://i.ytimg.com/vi/FQO07-wBO70/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "아리 - 안아줄게 (주류일절 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "WVbOs8a71wE",
+   "title": "참아보자 (기적의 형제 OST)",
+   "artist": "김기태",
+   "duration": "4:10",
+   "durationSec": 250,
+   "thumbnail": "https://i.ytimg.com/vi/WVbOs8a71wE/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "김기태 - 참아보자 (기적의 형제 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "1UecEnegC6k",
+   "title": "처음 순간 (꼭두의 계절 OST)",
+   "artist": "주은",
+   "duration": "3:27",
+   "durationSec": 207,
+   "thumbnail": "https://i.ytimg.com/vi/1UecEnegC6k/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "주은 - 처음 순간 (꼭두의 계절 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "yIV6QGe5-GA",
+   "title": "춤 (나의 해피엔드 OST)",
+   "artist": "다린",
+   "duration": "3:29",
+   "durationSec": 209,
+   "thumbnail": "https://i.ytimg.com/vi/yIV6QGe5-GA/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "다린 - 춤 (나의 해피엔드 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "k8nz-bDSiP0",
+   "title": "한번쯤 따뜻했으니 (신성한, 이혼 OST)",
+   "artist": "이라온",
+   "duration": "4:04",
+   "durationSec": 244,
+   "thumbnail": "https://i.ytimg.com/vi/k8nz-bDSiP0/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "이라온 - 한번쯤 따뜻했으니 (신성한, 이혼 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "YfmIWqEnggo",
+   "title": "휘 (꼭두의 계절 OST)",
+   "artist": "홍이삭",
+   "duration": "4:12",
+   "durationSec": 252,
+   "thumbnail": "https://i.ytimg.com/vi/YfmIWqEnggo/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "홍이삭 - 휘 (꼭두의 계절 OST) [Music Video]",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "aTC7KrL-2dg",
+   "title": "흔한 사랑 노래 (Feat.LiNCH of Rempest) (주류일절 OST)",
+   "artist": "김준형",
+   "duration": "3:41",
+   "durationSec": 221,
+   "thumbnail": "https://i.ytimg.com/vi/aTC7KrL-2dg/hqdefault.jpg",
+   "genre": "OST",
+   "playlist": "최애 드라마 속 그 노래",
+   "moods": [
+    "감성",
+    "이별"
+   ],
+   "views": 0,
+   "publishedAt": "",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "김준형 - 흔한 사랑 노래 (Feat.LiNCH of Rempest) (주류일절 OST) [Lyric Video]",
    "embedOk": true,
    "embedCheck": "player+oembed"
   },
