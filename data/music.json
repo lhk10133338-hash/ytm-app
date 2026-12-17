@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-17T03:11:41+00:00",
- "count": 466,
+ "generatedAt": "2026-12-17T21:16:21+00:00",
+ "count": 469,
  "genres": [
   "K-POP",
   "발라드",
@@ -52,9 +52,9 @@
    "playlist": "Stray Kids",
    "genre": "K-POP",
    "playlistId": "PL9K3xwFkFqWEUOC39i3GD1mio7QMGveuU",
-   "found": 11,
+   "found": 12,
    "added": 10,
-   "rejected": 89
+   "rejected": 88
   },
   {
    "key": "itzy",
@@ -529,7 +529,7 @@
     "운동"
    ],
    "views": 99126730,
-   "publishedAt": "2025-11-27",
+   "publishedAt": "",
    "channel": "JYP Entertainment",
    "rawTitle": "Stray Kids(스트레이 키즈) \"신선놀음 (DIVINE)\" M/V",
    "embedOk": true,
@@ -823,7 +823,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 42351719,
+   "views": 42415296,
    "publishedAt": "2026-11-20",
    "channel": "HYBE LABELS",
    "rawTitle": "SANTOS BRAVOS x &TEAM - “ORIGAMI” OFFICIAL MV",
@@ -1057,7 +1057,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 28911369,
+   "views": 28946004,
    "publishedAt": "2026-11-09",
    "channel": "SMTOWN",
    "rawTitle": "NCT DREAM 엔시티 드림 'Boogie Woogie' MV",
@@ -1352,7 +1352,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 15829856,
+   "views": 15845539,
    "publishedAt": "2026-10-25",
    "channel": "SMTOWN",
    "rawTitle": "RIIZE 라이즈 'Insomnia' MV",
@@ -1371,7 +1371,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 14459496,
+   "views": 14459681,
    "publishedAt": "2026-02-08",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "2026 YG SPECIAL AUDITION : GO! DEBUT",
@@ -1429,7 +1429,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 13283510,
+   "views": 13316566,
    "publishedAt": "2026-12-01",
    "channel": "JYP Entertainment",
    "rawTitle": "NiziU(니쥬) \"Jolly Jolly\" M/V",
@@ -1448,7 +1448,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 12665554,
+   "views": 12665585,
    "publishedAt": "2025-08-17",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "TREASURE & BABYMONSTER | YG ANNOUNCEMENT",
@@ -1526,7 +1526,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 11207107,
+   "views": 11207163,
    "publishedAt": "2026-02-12",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "2026 YG SPECIAL AUDITION : GO! DEBUT #2",
@@ -1565,7 +1565,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 10681918,
+   "views": 10707406,
    "publishedAt": "2026-12-01",
    "channel": "SMTOWN",
    "rawTitle": "EXO-KASE 엑소-카이세훈 'Waking Up The City' MV",
@@ -1584,7 +1584,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 10475562,
+   "views": 10475673,
    "publishedAt": "2026-03-03",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "2026 YG PLAN | YG ANNOUNCEMENT",
@@ -1631,6 +1631,25 @@
    "embedCheck": "player+oembed"
   },
   {
+   "videoId": "yiCVIT5q3Uw",
+   "title": "Irreplaceable",
+   "artist": "Stray Kids",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/yiCVIT5q3Uw/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · JYP",
+   "moods": [
+    "신나는"
+   ],
+   "views": 8154957,
+   "publishedAt": "2026-12-17",
+   "channel": "JYP Entertainment",
+   "rawTitle": "Stray Kids \"Irreplaceable\" M/V",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
    "videoId": "QrxDetnioXA",
    "title": "BOY",
    "artist": "NAYEON",
@@ -1642,7 +1661,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 8051945,
+   "views": 8090234,
    "publishedAt": "2026-11-26",
    "channel": "JYP Entertainment",
    "rawTitle": "NAYEON “BOY” M/V",
@@ -1680,7 +1699,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 7454476,
+   "views": 7454492,
    "publishedAt": "2026-01-05",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "2025-26 TREASURE TOUR [PULSE ON] - SPOT VIDEO",
@@ -1699,7 +1718,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 7265285,
+   "views": 7266063,
    "publishedAt": "2026-04-29",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "BABYMONSTER, TREASURE, AND UPCOMING ROOKIES | YG ANNOUNCEMENT",
@@ -1737,7 +1756,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 5978523,
+   "views": 5979108,
    "publishedAt": "2026-03-13",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "TREASURE - 2025-26 TOUR [PULSE ON] IN OSAKA ‘쾌지나 칭칭 + VolKno' LIVE PERFORMANCE",
@@ -1756,7 +1775,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 5924191,
+   "views": 5925075,
    "publishedAt": "2026-02-27",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "TREASURE - 2025-26 TOUR [PULSE ON] IN KANAGAWA ‘KING KONG’ JP Ver. LIVE PERFORMANCE",
@@ -1775,7 +1794,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 5809251,
+   "views": 5810308,
    "publishedAt": "2026-02-20",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "TREASURE - 2025-26 TOUR [PULSE ON] IN KANAGAWA ‘음 (MMM)’ JP Ver. LIVE PERFORMANCE",
@@ -1813,7 +1832,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 5311793,
+   "views": 5312621,
    "publishedAt": "2026-10-26",
    "channel": "SMTOWN",
    "rawTitle": "XIAOJUN 샤오쥔 'Hey, Somebody (English Ver.)' MV",
@@ -1985,7 +2004,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 3558873,
+   "views": 3608289,
    "publishedAt": "2026-11-30",
    "channel": "SMTOWN",
    "rawTitle": "TAEYEON 태연 'Unspecial' MV",
@@ -2101,7 +2120,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 2989840,
+   "views": 3027488,
    "publishedAt": "2026-11-30",
    "channel": "SMTOWN",
    "rawTitle": "PLAVE X RIIZE 'Lowkey' MV",
@@ -2236,7 +2255,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 2308125,
+   "views": 2316988,
    "publishedAt": "2026-11-20",
    "channel": "HYBE LABELS",
    "rawTitle": "The Wildcard Club 'Click Flick' Official MV  |  AmaLee, Dokibird, ironmouse, Rin Penrose",
@@ -2333,7 +2352,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 1853541,
+   "views": 1857116,
    "publishedAt": "2026-11-03",
    "channel": "SMTOWN",
    "rawTitle": "Red Velvet - IRENE & SEULGI 'Cheetah' MV",
@@ -2428,7 +2447,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 1552291,
+   "views": 1567901,
    "publishedAt": "2026-11-30",
    "channel": "HYBE LABELS",
    "rawTitle": "TXT (투모로우바이투게더) ‘Sweet Dreams’ Official MV",
@@ -2466,7 +2485,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 1390456,
+   "views": 1398844,
    "publishedAt": "2026-12-04",
    "channel": "SMTOWN",
    "rawTitle": "[SM Classics] 서울시립교향악단 '첫 눈 (Orchestra Ver.)' MV",
@@ -2524,7 +2543,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 1069969,
+   "views": 1071250,
    "publishedAt": "2026-08-10",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "2026 YG GLOBAL AUDITION",
@@ -2581,7 +2600,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 659293,
+   "views": 722890,
    "publishedAt": "2026-12-15",
    "channel": "JYP Entertainment",
    "rawTitle": "[2026 JYP EDM DAY] Every Dream Matters! (w.SKZOO)",
@@ -2717,7 +2736,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 343597,
+   "views": 344797,
    "publishedAt": "2026-11-24",
    "channel": "HYBE LABELS",
    "rawTitle": "[2026 BIGHIT MUSIC GLOBAL AUDITION] 🌟 Message From #CORTIS",
@@ -2785,6 +2804,25 @@
    "embedCheck": "player+oembed"
   },
   {
+   "videoId": "ZFhNEE9C7Dw",
+   "title": "2026 JYP EDM DAY 리노의 첫 연기 도전",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/ZFhNEE9C7Dw/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · JYP",
+   "moods": [
+    "신나는"
+   ],
+   "views": 237873,
+   "publishedAt": "2026-12-16",
+   "channel": "JYP Entertainment",
+   "rawTitle": "[2026 JYP EDM DAY] 리노의 첫 연기 도전🐰",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
    "videoId": "Cf3daiQ4lBU",
    "title": "Angel Bite",
    "artist": "TXT",
@@ -2796,7 +2834,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 228306,
+   "views": 229700,
    "publishedAt": "2026-11-16",
    "channel": "HYBE LABELS",
    "rawTitle": "TXT (투모로우바이투게더) ‘Angel Bite’ Official MV",
@@ -2824,25 +2862,6 @@
    "embedCheck": "player+oembed"
   },
   {
-   "videoId": "ZFhNEE9C7Dw",
-   "title": "2026 JYP EDM DAY 리노의 첫 연기 도전",
-   "artist": "Various Artists",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/ZFhNEE9C7Dw/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "최신 K-POP · JYP",
-   "moods": [
-    "신나는"
-   ],
-   "views": 205997,
-   "publishedAt": "2026-12-16",
-   "channel": "JYP Entertainment",
-   "rawTitle": "[2026 JYP EDM DAY] 리노의 첫 연기 도전🐰",
-   "embedOk": true,
-   "embedCheck": "rss"
-  },
-  {
    "videoId": "SDoAcxlVYQw",
    "title": "Make no sense",
    "artist": "16",
@@ -2861,6 +2880,25 @@
    "rawTitle": "16 - Make no sense [Music Video]",
    "embedOk": true,
    "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "tIguRJxwFZM",
+   "title": "2026 JYP EDM DAY 아이엔의 첫 연기 도전",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/tIguRJxwFZM/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · JYP",
+   "moods": [
+    "신나는"
+   ],
+   "views": 202879,
+   "publishedAt": "2026-12-16",
+   "channel": "JYP Entertainment",
+   "rawTitle": "[2026 JYP EDM DAY] 아이엔의 첫 연기 도전🦊",
+   "embedOk": true,
+   "embedCheck": "rss"
   },
   {
    "videoId": "lLZBssi-MV4",
@@ -2932,7 +2970,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 179364,
+   "views": 179977,
    "publishedAt": "2026-11-19",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "[Playlist] 고작 이별하기 위해 널 사랑한 건 아닌데 (Singing My Blues)",
@@ -2951,29 +2989,10 @@
    "moods": [
     "신나는"
    ],
-   "views": 175204,
+   "views": 175812,
    "publishedAt": "2026-11-26",
    "channel": "YG ENTERTAINMENT",
    "rawTitle": "[Playlist] 힙합은 기세다. YG HIPHOP ARCHIVE | 1997-2026",
-   "embedOk": true,
-   "embedCheck": "rss"
-  },
-  {
-   "videoId": "tIguRJxwFZM",
-   "title": "2026 JYP EDM DAY 아이엔의 첫 연기 도전",
-   "artist": "Various Artists",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/tIguRJxwFZM/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "최신 K-POP · JYP",
-   "moods": [
-    "신나는"
-   ],
-   "views": 162869,
-   "publishedAt": "2026-12-16",
-   "channel": "JYP Entertainment",
-   "rawTitle": "[2026 JYP EDM DAY] 아이엔의 첫 연기 도전🦊",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -3049,7 +3068,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 77777,
+   "views": 94504,
    "publishedAt": "2026-12-16",
    "channel": "JYP Entertainment",
    "rawTitle": "[2026 JYP EDM DAY] 방찬의 첫 연기 도전🐺",
@@ -3068,7 +3087,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 73129,
+   "views": 75029,
    "publishedAt": "2026-12-10",
    "channel": "HYBE LABELS",
    "rawTitle": "민규 (MINGYU) '헬렐레 (Helelleh)' Official MV",
@@ -3127,7 +3146,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 45376,
+   "views": 46045,
    "publishedAt": "2026-12-02",
    "channel": "SMTOWN",
    "rawTitle": "2027 SM GLOBAL AUDITION",
@@ -3146,7 +3165,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 44470,
+   "views": 45910,
    "publishedAt": "2026-12-08",
    "channel": "JYP Entertainment",
    "rawTitle": "JYP 접근성 개선 프로젝트 [NEXZ 1ST ASIA TOUR  SAUCIN' THE WORLD]",
@@ -3165,7 +3184,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 39525,
+   "views": 39569,
    "publishedAt": "2026-11-24",
    "channel": "SMTOWN",
    "rawTitle": "SMTOWN RUN CLUB 26 | Recap Video",
@@ -3185,7 +3204,7 @@
     "신나는",
     "청량"
    ],
-   "views": 31306,
+   "views": 32821,
    "publishedAt": "2026-12-11",
    "channel": "1theK (원더케이)",
    "rawTitle": "tripleS(트리플에스) Aura ‘Dream Drip’ Official MV",
@@ -3211,26 +3230,6 @@
    "rawTitle": "시우민 (XIUMIN) 'WHEE!' MV",
    "embedOk": true,
    "embedCheck": "player+oembed"
-  },
-  {
-   "videoId": "GNuPW_HhwWY",
-   "title": "MV JUKJAE(적재) _ All I Want Is Christmas (with SAM KIM(샘킴))",
-   "artist": "Various Artists",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/GNuPW_HhwWY/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "최신 K-POP · 1theK",
-   "moods": [
-    "신나는",
-    "청량"
-   ],
-   "views": 21836,
-   "publishedAt": "2026-12-10",
-   "channel": "1theK (원더케이)",
-   "rawTitle": "[MV] JUKJAE(적재) _ All I Want Is Christmas (with SAM KIM(샘킴))",
-   "embedOk": true,
-   "embedCheck": "rss"
   },
   {
    "videoId": "tuJNrs2RMKM",
@@ -3265,7 +3264,7 @@
     "신나는",
     "청량"
    ],
-   "views": 14251,
+   "views": 14613,
    "publishedAt": "2026-12-12",
    "channel": "1theK (원더케이)",
    "rawTitle": "[MV] YABBI(야삐) _ My Dog",
@@ -3273,22 +3272,22 @@
    "embedCheck": "rss"
   },
   {
-   "videoId": "PM7fCXo4EVQ",
-   "title": "MV TNAGR (티네이저) _ Ballin'",
-   "artist": "Various Artists",
+   "videoId": "sqfxgGJpBwA",
+   "title": "Break The Silence",
+   "artist": "Kim Sung Kyu",
    "duration": "3:30",
    "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/PM7fCXo4EVQ/hqdefault.jpg",
+   "thumbnail": "https://i.ytimg.com/vi/sqfxgGJpBwA/hqdefault.jpg",
    "genre": "K-POP",
    "playlist": "최신 K-POP · 1theK",
    "moods": [
     "신나는",
     "청량"
    ],
-   "views": 9189,
-   "publishedAt": "2026-12-09",
+   "views": 10284,
+   "publishedAt": "2026-12-17",
    "channel": "1theK (원더케이)",
-   "rawTitle": "[MV] TNAGR (티네이저) _ Ballin' (Performance Video)",
+   "rawTitle": "Kim Sung Kyu(김성규) - Break The Silence (Official Video)",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -3305,10 +3304,50 @@
     "신나는",
     "청량"
    ],
-   "views": 8994,
+   "views": 9654,
    "publishedAt": "2026-12-15",
    "channel": "1theK (원더케이)",
    "rawTitle": "[MV] slowly(슬로울리) _ A Beautiful Farewell(아름다운 이별)",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "NynUrTDZXlQ",
+   "title": "MV HanChaeMin(한채민) _ Nightday",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/NynUrTDZXlQ/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 9526,
+   "publishedAt": "2026-12-16",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "[MV] HanChaeMin(한채민) _ Nightday",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "V234t5r1DvI",
+   "title": "MV Choi Chunghyeon(최충현 (화곡동 청개구리)) _ Snowflake(눈꽃)",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/V234t5r1DvI/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 8953,
+   "publishedAt": "2026-12-16",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "[MV] Choi Chunghyeon(최충현 (화곡동 청개구리)) _ Snowflake(눈꽃)",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -3345,7 +3384,7 @@
     "신나는",
     "청량"
    ],
-   "views": 8214,
+   "views": 8582,
    "publishedAt": "2026-12-15",
    "channel": "1theK (원더케이)",
    "rawTitle": "[MV] Park Seoro(박서로) _ ECHOES",
@@ -3353,62 +3392,22 @@
    "embedCheck": "rss"
   },
   {
-   "videoId": "Va9R76PMYdo",
-   "title": "MV Ireh(이레) _ Get Up",
+   "videoId": "KERFW_6IQpI",
+   "title": "MV Youth is Now(청바지), DENIM(데님) _ don't(마마마)",
    "artist": "Various Artists",
    "duration": "3:30",
    "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/Va9R76PMYdo/hqdefault.jpg",
+   "thumbnail": "https://i.ytimg.com/vi/KERFW_6IQpI/hqdefault.jpg",
    "genre": "K-POP",
    "playlist": "최신 K-POP · 1theK",
    "moods": [
     "신나는",
     "청량"
    ],
-   "views": 7779,
-   "publishedAt": "2026-12-10",
+   "views": 7201,
+   "publishedAt": "2026-12-17",
    "channel": "1theK (원더케이)",
-   "rawTitle": "[MV] Ireh(이레) _ Get Up",
-   "embedOk": true,
-   "embedCheck": "rss"
-  },
-  {
-   "videoId": "V234t5r1DvI",
-   "title": "MV Choi Chunghyeon(최충현 (화곡동 청개구리)) _ Snowflake(눈꽃)",
-   "artist": "Various Artists",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/V234t5r1DvI/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "최신 K-POP · 1theK",
-   "moods": [
-    "신나는",
-    "청량"
-   ],
-   "views": 7398,
-   "publishedAt": "2026-12-16",
-   "channel": "1theK (원더케이)",
-   "rawTitle": "[MV] Choi Chunghyeon(최충현 (화곡동 청개구리)) _ Snowflake(눈꽃)",
-   "embedOk": true,
-   "embedCheck": "rss"
-  },
-  {
-   "videoId": "NynUrTDZXlQ",
-   "title": "MV HanChaeMin(한채민) _ Nightday",
-   "artist": "Various Artists",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/NynUrTDZXlQ/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "최신 K-POP · 1theK",
-   "moods": [
-    "신나는",
-    "청량"
-   ],
-   "views": 7259,
-   "publishedAt": "2026-12-16",
-   "channel": "1theK (원더케이)",
-   "rawTitle": "[MV] HanChaeMin(한채민) _ Nightday",
+   "rawTitle": "[MV] Youth is Now(청바지), DENIM(데님) _ don't(마마마)",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -3425,7 +3424,7 @@
     "신나는",
     "청량"
    ],
-   "views": 6810,
+   "views": 6972,
    "publishedAt": "2026-12-13",
    "channel": "1theK (원더케이)",
    "rawTitle": "[MV] DUPAMO(듀파모) _ DUPAMO Merry Christmas Carol(듀파모 메리 크리스마스 캐롤)",
@@ -3451,6 +3450,66 @@
    "rawTitle": "8TURN (에잇턴) - 'LEGGO' [Music Video]",
    "embedOk": true,
    "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "-WPulLNEJQk",
+   "title": "MV Ahn Sol Hee(안솔희) _ Wish I Could Hold You(널 붙잡고 싶은데)",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/-WPulLNEJQk/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 4649,
+   "publishedAt": "2026-12-17",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "[MV] Ahn Sol Hee(안솔희) _ Wish I Could Hold You(널 붙잡고 싶은데)",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "HrldUQTR07E",
+   "title": "MV Hebi _ Our Season(우리들의 계절은)",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/HrldUQTR07E/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 3921,
+   "publishedAt": "2026-12-17",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "[MV] Hebi _ Our Season(우리들의 계절은)",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "HTLe17WZ3YA",
+   "title": "MV Jin Min Ho(진민호) _ Dear Sleepless Me(잠에 들지 못하는 나에게)",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/HTLe17WZ3YA/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 3790,
+   "publishedAt": "2026-12-17",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "[MV] Jin Min Ho(진민호) _ Dear Sleepless Me(잠에 들지 못하는 나에게)",
+   "embedOk": true,
+   "embedCheck": "rss"
   },
   {
    "videoId": "g6-lbfBGP9w",
@@ -3491,6 +3550,26 @@
    "rawTitle": "한서인 - 시간을 지나 [Music Video]",
    "embedOk": true,
    "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "Dpox0fqwlhM",
+   "title": "MV Hebi _ OVERCLOCK(오버클럭)",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/Dpox0fqwlhM/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 2959,
+   "publishedAt": "2026-12-17",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "[MV] Hebi _ OVERCLOCK(오버클럭)",
+   "embedOk": true,
+   "embedCheck": "rss"
   },
   {
    "videoId": "JsT445NqkMk",
@@ -3691,46 +3770,6 @@
    "rawTitle": "Macker & Filip Grönlund - Promise [Music Video]",
    "embedOk": true,
    "embedCheck": "player+oembed"
-  },
-  {
-   "videoId": "KERFW_6IQpI",
-   "title": "MV Youth is Now(청바지), DENIM(데님) _ don't(마마마)",
-   "artist": "Various Artists",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/KERFW_6IQpI/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "최신 K-POP · 1theK",
-   "moods": [
-    "신나는",
-    "청량"
-   ],
-   "views": 127,
-   "publishedAt": "2026-12-17",
-   "channel": "1theK (원더케이)",
-   "rawTitle": "[MV] Youth is Now(청바지), DENIM(데님) _ don't(마마마)",
-   "embedOk": true,
-   "embedCheck": "rss"
-  },
-  {
-   "videoId": "-WPulLNEJQk",
-   "title": "MV Ahn Sol Hee(안솔희) _ Wish I Could Hold You(널 붙잡고 싶은데)",
-   "artist": "Various Artists",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/-WPulLNEJQk/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "최신 K-POP · 1theK",
-   "moods": [
-    "신나는",
-    "청량"
-   ],
-   "views": 103,
-   "publishedAt": "2026-12-17",
-   "channel": "1theK (원더케이)",
-   "rawTitle": "[MV] Ahn Sol Hee(안솔희) _ Wish I Could Hold You(널 붙잡고 싶은데)",
-   "embedOk": true,
-   "embedCheck": "rss"
   },
   {
    "videoId": "hal7M_k5t7E",
@@ -5354,7 +5393,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 17517420,
+   "views": 17521684,
    "publishedAt": "2023-03-30",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "VOID",
@@ -5449,7 +5488,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 7781157,
+   "views": 7781492,
    "publishedAt": "2019-08-29",
    "channel": "Tones And I - Topic",
    "rawTitle": "Johnny Run Away",
@@ -5506,7 +5545,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 6652007,
+   "views": 6653802,
    "publishedAt": "2023-03-30",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "BATTLE OF THE LARYNX",
@@ -5620,7 +5659,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 4626882,
+   "views": 4628101,
    "publishedAt": "2017-01-29",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "Soap",
@@ -5715,7 +5754,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 4078575,
+   "views": 4079534,
    "publishedAt": "2017-02-18",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "Carousel",
@@ -5753,7 +5792,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 3812435,
+   "views": 3812701,
    "publishedAt": "2019-09-05",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "Drama Club",
@@ -5905,7 +5944,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 1995006,
+   "views": 1995647,
    "publishedAt": "2022-03-17",
    "channel": "GAYLE - Topic",
    "rawTitle": "ur just horny",
@@ -5981,7 +6020,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 1343421,
+   "views": 1343506,
    "publishedAt": "2019-09-05",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "Wheels on the Bus",
@@ -6000,7 +6039,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 1261872,
+   "views": 1261938,
    "publishedAt": "2019-09-05",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "Strawberry Shortcake",
@@ -6076,7 +6115,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 887819,
+   "views": 887957,
    "publishedAt": "2019-09-05",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "Recess",
@@ -6095,7 +6134,7 @@
    "moods": [
     "잔잔한"
    ],
-   "views": 799993,
+   "views": 800050,
    "publishedAt": "2019-09-05",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "Orange Juice",
@@ -6114,7 +6153,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 728034,
+   "views": 728142,
    "publishedAt": "2023-07-20",
    "channel": "GAYLE - Topic",
    "rawTitle": "butterflies",
@@ -6133,7 +6172,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 609562,
+   "views": 609666,
    "publishedAt": "2022-03-17",
    "channel": "GAYLE - Topic",
    "rawTitle": "luv starved",
@@ -6152,7 +6191,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 559453,
+   "views": 559479,
    "publishedAt": "2024-02-01",
    "channel": "Tones And I - Topic",
    "rawTitle": "Dreaming",
@@ -6171,7 +6210,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 449091,
+   "views": 449365,
    "publishedAt": "2024-02-15",
    "channel": "Royal & the Serpent - Topic",
    "rawTitle": "kinda smacks",
@@ -6190,7 +6229,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 448427,
+   "views": 448663,
    "publishedAt": "2023-03-30",
    "channel": "Tones And I - Topic",
    "rawTitle": "I Am Free",
@@ -6209,7 +6248,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 425891,
+   "views": 425957,
    "publishedAt": "2022-10-06",
    "channel": "GAYLE - Topic",
    "rawTitle": "ALEX",
@@ -6228,7 +6267,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 410835,
+   "views": 410906,
    "publishedAt": "2022-08-25",
    "channel": "GAYLE - Topic",
    "rawTitle": "god has a sense of humor",
@@ -6247,7 +6286,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 367218,
+   "views": 367232,
    "publishedAt": "2024-03-11",
    "channel": "Tones And I - Topic",
    "rawTitle": "I Get High",
@@ -6266,7 +6305,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 272266,
+   "views": 272298,
    "publishedAt": "2022-03-17",
    "channel": "GAYLE - Topic",
    "rawTitle": "sleeping with my friends",
@@ -6304,7 +6343,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 220781,
+   "views": 220811,
    "publishedAt": "2022-03-17",
    "channel": "GAYLE - Topic",
    "rawTitle": "e-z (feat. UPSAHL & Blu DeTiger)",
@@ -6343,7 +6382,7 @@
     "드라이브",
     "청량"
    ],
-   "views": 11834,
+   "views": 12918,
    "publishedAt": "2026-12-09",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "조덕배 선생님과 정서주가 함께 들려주는 ‘꿈에’",
@@ -6363,7 +6402,7 @@
     "드라이브",
     "청량"
    ],
-   "views": 2710,
+   "views": 2737,
    "publishedAt": "2026-12-10",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "[Playlist] 바이스 시티의 밤거리를 질주해🌃 | GTA VI: The Album 전곡 듣기",
@@ -6383,7 +6422,7 @@
     "드라이브",
     "청량"
    ],
-   "views": 2626,
+   "views": 2685,
    "publishedAt": "2026-12-10",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "애쉬 (Ashe) - Lasso The Moon 가사 번역 라이브",
@@ -6403,50 +6442,10 @@
     "드라이브",
     "청량"
    ],
-   "views": 2489,
+   "views": 2593,
    "publishedAt": "2026-12-14",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "이대열 (LEE DAEYEOL) - Holy Happy Day [Music Video]",
-   "embedOk": true,
-   "embedCheck": "rss"
-  },
-  {
-   "videoId": "gZGutTe5d7g",
-   "title": "크리스마스 초대장(Christmas Invitation)",
-   "artist": "YNR",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/gZGutTe5d7g/hqdefault.jpg",
-   "genre": "팝송",
-   "playlist": "최신 가요 · Warner",
-   "moods": [
-    "드라이브",
-    "청량"
-   ],
-   "views": 1461,
-   "publishedAt": "2026-12-09",
-   "channel": "워너뮤직코리아 (Warner Music Korea)",
-   "rawTitle": "이날(YNR) - 크리스마스 초대장(Christmas Invitation) [Lyric Video]",
-   "embedOk": true,
-   "embedCheck": "rss"
-  },
-  {
-   "videoId": "xJZfpl3XgOE",
-   "title": "Silent Night",
-   "artist": "DALL",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/xJZfpl3XgOE/hqdefault.jpg",
-   "genre": "팝송",
-   "playlist": "최신 가요 · Warner",
-   "moods": [
-    "드라이브",
-    "청량"
-   ],
-   "views": 1420,
-   "publishedAt": "2026-12-15",
-   "channel": "워너뮤직코리아 (Warner Music Korea)",
-   "rawTitle": "DALL(달) - Silent Night [Music Video]",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -6463,7 +6462,7 @@
     "드라이브",
     "청량"
    ],
-   "views": 1357,
+   "views": 1626,
    "publishedAt": "2026-12-15",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "애쉬 (Ashe) - Funeral 가사 번역 뮤직비디오",
@@ -6483,10 +6482,70 @@
     "드라이브",
     "청량"
    ],
-   "views": 1322,
+   "views": 1553,
    "publishedAt": "2026-12-15",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "고점 뚫고 또 신고가 갱신 중인 돈 톨리버📈🔥",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "xJZfpl3XgOE",
+   "title": "Silent Night",
+   "artist": "DALL",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/xJZfpl3XgOE/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "최신 가요 · Warner",
+   "moods": [
+    "드라이브",
+    "청량"
+   ],
+   "views": 1529,
+   "publishedAt": "2026-12-15",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "DALL(달) - Silent Night [Music Video]",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "gZGutTe5d7g",
+   "title": "크리스마스 초대장(Christmas Invitation)",
+   "artist": "YNR",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/gZGutTe5d7g/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "최신 가요 · Warner",
+   "moods": [
+    "드라이브",
+    "청량"
+   ],
+   "views": 1465,
+   "publishedAt": "2026-12-09",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "이날(YNR) - 크리스마스 초대장(Christmas Invitation) [Lyric Video]",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "skMQSai6GoM",
+   "title": "Bluff",
+   "artist": "COII",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/skMQSai6GoM/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "최신 가요 · Warner",
+   "moods": [
+    "드라이브",
+    "청량"
+   ],
+   "views": 1379,
+   "publishedAt": "2026-12-17",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "COII - Bluff [Lyric Video]",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -6503,7 +6562,7 @@
     "드라이브",
     "청량"
    ],
-   "views": 929,
+   "views": 936,
    "publishedAt": "2026-12-11",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "#EVENT 크리스마스 D-14✨",
@@ -6523,30 +6582,10 @@
     "드라이브",
     "청량"
    ],
-   "views": 888,
+   "views": 894,
    "publishedAt": "2026-12-10",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "오늘부터 IN N OUT만 출 테야🕺",
-   "embedOk": true,
-   "embedCheck": "rss"
-  },
-  {
-   "videoId": "dh7XbIP2ISk",
-   "title": "도니, 이리와서 나랑 춤춰줘",
-   "artist": "Various Artists",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/dh7XbIP2ISk/hqdefault.jpg",
-   "genre": "팝송",
-   "playlist": "최신 가요 · Warner",
-   "moods": [
-    "드라이브",
-    "청량"
-   ],
-   "views": 813,
-   "publishedAt": "2026-12-10",
-   "channel": "워너뮤직코리아 (Warner Music Korea)",
-   "rawTitle": "도니, 이리와서 나랑 춤춰줘🖤",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -6563,10 +6602,30 @@
     "드라이브",
     "청량"
    ],
-   "views": 402,
+   "views": 866,
    "publishedAt": "2026-12-17",
    "channel": "워너뮤직코리아 (Warner Music Korea)",
    "rawTitle": "˗ˋˏ와 편집하면서도 잠들 뻔했어ˎˊ˗",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "dh7XbIP2ISk",
+   "title": "도니, 이리와서 나랑 춤춰줘",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/dh7XbIP2ISk/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "최신 가요 · Warner",
+   "moods": [
+    "드라이브",
+    "청량"
+   ],
+   "views": 816,
+   "publishedAt": "2026-12-10",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "도니, 이리와서 나랑 춤춰줘🖤",
    "embedOk": true,
    "embedCheck": "rss"
   },
