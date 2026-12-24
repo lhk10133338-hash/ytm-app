@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-24T04:19:54+00:00",
- "count": 431,
+ "generatedAt": "2026-12-24T10:15:48+00:00",
+ "count": 471,
  "genres": [
   "K-POP",
   "발라드",
@@ -450,7 +450,7 @@
     "운동"
    ],
    "views": 131283128,
-   "publishedAt": "",
+   "publishedAt": "2026-08-07",
    "channel": "JYP Entertainment",
    "rawTitle": "Stray Kids(스트레이 키즈) \"This & That\" M/V",
    "embedOk": true,
@@ -470,7 +470,7 @@
     "청량"
    ],
    "views": 122887081,
-   "publishedAt": "",
+   "publishedAt": "2023-07-21",
    "channel": "HYBE LABELS",
    "rawTitle": "NewJeans (뉴진스) 'ETA' Official MV",
    "embedOk": true,
@@ -589,7 +589,7 @@
     "청량"
    ],
    "views": 88732552,
-   "publishedAt": "",
+   "publishedAt": "2024-04-26",
    "channel": "HYBE LABELS",
    "rawTitle": "NewJeans (뉴진스) 'Bubble Gum' Official MV",
    "embedOk": true,
@@ -629,7 +629,7 @@
     "운동"
    ],
    "views": 71353505,
-   "publishedAt": "",
+   "publishedAt": "2026-06-24",
    "channel": "JYP Entertainment",
    "rawTitle": "Stray Kids(스트레이 키즈) \"RUN IT\" M/V",
    "embedOk": true,
@@ -823,7 +823,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 42763278,
+   "views": 42771404,
    "publishedAt": "2026-11-20",
    "channel": "HYBE LABELS",
    "rawTitle": "SANTOS BRAVOS x &TEAM - “ORIGAMI” OFFICIAL MV",
@@ -863,7 +863,7 @@
     "청량"
    ],
    "views": 40642120,
-   "publishedAt": "",
+   "publishedAt": "2023-07-25",
    "channel": "HYBE LABELS",
    "rawTitle": "NewJeans (뉴진스) 'ASAP' Official MV",
    "embedOk": true,
@@ -1037,7 +1037,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 31443234,
+   "views": 31513039,
    "publishedAt": "2026-12-17",
    "channel": "JYP Entertainment",
    "rawTitle": "Stray Kids \"Irreplaceable\" M/V",
@@ -1076,7 +1076,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 29209783,
+   "views": 29224266,
    "publishedAt": "2026-11-09",
    "channel": "SMTOWN",
    "rawTitle": "NCT DREAM 엔시티 드림 'Boogie Woogie' MV",
@@ -1255,7 +1255,7 @@
     "운동"
    ],
    "views": 20604070,
-   "publishedAt": "",
+   "publishedAt": "2026-05-18",
    "channel": "JYP Entertainment",
    "rawTitle": "ITZY(있지) “Motto” M/V",
    "embedOk": true,
@@ -1371,10 +1371,29 @@
    "moods": [
     "신나는"
    ],
-   "views": 15960761,
+   "views": 15966162,
    "publishedAt": "2026-10-25",
    "channel": "SMTOWN",
    "rawTitle": "RIIZE 라이즈 'Insomnia' MV",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "f2oMCIMHYMg",
+   "title": "GO! DEBUT",
+   "artist": "2026 YG SPECIAL AUDITION",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/f2oMCIMHYMg/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · YG",
+   "moods": [
+    "신나는"
+   ],
+   "views": 14460873,
+   "publishedAt": "2026-02-08",
+   "channel": "YG ENTERTAINMENT",
+   "rawTitle": "2026 YG SPECIAL AUDITION : GO! DEBUT",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -1409,7 +1428,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 13542839,
+   "views": 13554021,
    "publishedAt": "2026-12-01",
    "channel": "JYP Entertainment",
    "rawTitle": "NiziU(니쥬) \"Jolly Jolly\" M/V",
@@ -1437,6 +1456,25 @@
    "embedCheck": "player+oembed"
   },
   {
+   "videoId": "Wtad28yB-7s",
+   "title": "YG ANNOUNCEMENT",
+   "artist": "TREASURE & BABYMONSTER",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/Wtad28yB-7s/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · YG",
+   "moods": [
+    "신나는"
+   ],
+   "views": 12665940,
+   "publishedAt": "2025-08-17",
+   "channel": "YG ENTERTAINMENT",
+   "rawTitle": "TREASURE & BABYMONSTER | YG ANNOUNCEMENT",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
    "videoId": "WI4__7z_dJw",
    "title": "ANIMAL",
    "artist": "BOYNEXTDOOR",
@@ -1450,7 +1488,7 @@
     "청량"
    ],
    "views": 12238124,
-   "publishedAt": "",
+   "publishedAt": "2026-09-28",
    "channel": "HYBE LABELS",
    "rawTitle": "BOYNEXTDOOR (보이넥스트도어) 'ANIMAL' Official MV",
    "embedOk": true,
@@ -1469,7 +1507,7 @@
     "신나는"
    ],
    "views": 12077372,
-   "publishedAt": "",
+   "publishedAt": "2026-03-01",
    "channel": "BLACKPINK",
    "rawTitle": "BLACKPINK - ‘Champion’ (Official Audio)",
    "embedOk": true,
@@ -1496,6 +1534,25 @@
    "embedCheck": "player+oembed"
   },
   {
+   "videoId": "PYoXSXuQlls",
+   "title": "GO! DEBUT #2",
+   "artist": "2026 YG SPECIAL AUDITION",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/PYoXSXuQlls/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · YG",
+   "moods": [
+    "신나는"
+   ],
+   "views": 11207607,
+   "publishedAt": "2026-02-12",
+   "channel": "YG ENTERTAINMENT",
+   "rawTitle": "2026 YG SPECIAL AUDITION : GO! DEBUT #2",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
    "videoId": "pe-rk1ekb4w",
    "title": "Lovesick",
    "artist": "CHAERYEONG",
@@ -1509,7 +1566,7 @@
     "운동"
    ],
    "views": 11006067,
-   "publishedAt": "",
+   "publishedAt": "2026-11-09",
    "channel": "JYP Entertainment",
    "rawTitle": "CHAERYEONG(채령) “Lovesick” M/V",
    "embedOk": true,
@@ -1527,10 +1584,29 @@
    "moods": [
     "신나는"
    ],
-   "views": 10860427,
+   "views": 10865434,
    "publishedAt": "2026-12-01",
    "channel": "SMTOWN",
    "rawTitle": "EXO-KASE 엑소-카이세훈 'Waking Up The City' MV",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "lewIsCDK0hE",
+   "title": "YG ANNOUNCEMENT",
+   "artist": "2026 YG PLAN",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/lewIsCDK0hE/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · YG",
+   "moods": [
+    "신나는"
+   ],
+   "views": 10476602,
+   "publishedAt": "2026-03-03",
+   "channel": "YG ENTERTAINMENT",
+   "rawTitle": "2026 YG PLAN | YG ANNOUNCEMENT",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -1593,6 +1669,44 @@
    "embedCheck": "player+oembed"
   },
   {
+   "videoId": "kSOUe81ko9o",
+   "title": "SPOT VIDEO",
+   "artist": "2025-26 TREASURE TOUR PULSE ON",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/kSOUe81ko9o/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · YG",
+   "moods": [
+    "신나는"
+   ],
+   "views": 7454593,
+   "publishedAt": "2026-01-05",
+   "channel": "YG ENTERTAINMENT",
+   "rawTitle": "2025-26 TREASURE TOUR [PULSE ON] - SPOT VIDEO",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "6z37Xv9dTT4",
+   "title": "YG ANNOUNCEMENT",
+   "artist": "BABYMONSTER, TREASURE, AND UPCOMING ROOKIES",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/6z37Xv9dTT4/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · YG",
+   "moods": [
+    "신나는"
+   ],
+   "views": 7271944,
+   "publishedAt": "2026-04-29",
+   "channel": "YG ENTERTAINMENT",
+   "rawTitle": "BABYMONSTER, TREASURE, AND UPCOMING ROOKIES | YG ANNOUNCEMENT",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
    "videoId": "AJ2QxtR0dJc",
    "title": "Me and my",
    "artist": "BLACKPINK",
@@ -1605,11 +1719,68 @@
     "신나는"
    ],
    "views": 6616867,
-   "publishedAt": "",
+   "publishedAt": "2026-03-01",
    "channel": "BLACKPINK",
    "rawTitle": "BLACKPINK - ‘Me and my’ (Official Audio)",
    "embedOk": true,
    "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "7Z4-tGlx1cg",
+   "title": "쾌지나 칭칭 + VolKno",
+   "artist": "TREASURE - 2025-26 TOUR PULSE ON IN OSAKA",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/7Z4-tGlx1cg/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · YG",
+   "moods": [
+    "신나는"
+   ],
+   "views": 5983351,
+   "publishedAt": "2026-03-13",
+   "channel": "YG ENTERTAINMENT",
+   "rawTitle": "TREASURE - 2025-26 TOUR [PULSE ON] IN OSAKA ‘쾌지나 칭칭 + VolKno' LIVE PERFORMANCE",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "h_wKZweFN1E",
+   "title": "KING KONG",
+   "artist": "TREASURE - 2025-26 TOUR PULSE ON IN KANAGAWA",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/h_wKZweFN1E/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · YG",
+   "moods": [
+    "신나는"
+   ],
+   "views": 5931937,
+   "publishedAt": "2026-02-27",
+   "channel": "YG ENTERTAINMENT",
+   "rawTitle": "TREASURE - 2025-26 TOUR [PULSE ON] IN KANAGAWA ‘KING KONG’ JP Ver. LIVE PERFORMANCE",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "uOyceIcYE3I",
+   "title": "음 (MMM)",
+   "artist": "TREASURE - 2025-26 TOUR PULSE ON IN KANAGAWA",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/uOyceIcYE3I/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · YG",
+   "moods": [
+    "신나는"
+   ],
+   "views": 5818457,
+   "publishedAt": "2026-02-20",
+   "channel": "YG ENTERTAINMENT",
+   "rawTitle": "TREASURE - 2025-26 TOUR [PULSE ON] IN KANAGAWA ‘음 (MMM)’ JP Ver. LIVE PERFORMANCE",
+   "embedOk": true,
+   "embedCheck": "rss"
   },
   {
    "videoId": "Mk-lWh31BK4",
@@ -1642,7 +1813,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 5319769,
+   "views": 5320102,
    "publishedAt": "2026-10-26",
    "channel": "SMTOWN",
    "rawTitle": "XIAOJUN 샤오쥔 'Hey, Somebody (English Ver.)' MV",
@@ -1701,7 +1872,7 @@
     "신나는"
    ],
    "views": 4674365,
-   "publishedAt": "",
+   "publishedAt": "2026-08-08",
    "channel": "BLACKPINK",
    "rawTitle": "BLACKPINK 10TH ANNIVERSARY",
    "embedOk": true,
@@ -1777,7 +1948,7 @@
     "신나는"
    ],
    "views": 4071838,
-   "publishedAt": "",
+   "publishedAt": "2026-03-01",
    "channel": "BLACKPINK",
    "rawTitle": "BLACKPINK - ‘Fxxxboy’ (Official Audio)",
    "embedOk": true,
@@ -1795,7 +1966,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 3900990,
+   "views": 3913470,
    "publishedAt": "2026-11-30",
    "channel": "SMTOWN",
    "rawTitle": "TAEYEON 태연 'Unspecial' MV",
@@ -1911,7 +2082,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 3242440,
+   "views": 3251696,
    "publishedAt": "2026-11-30",
    "channel": "SMTOWN",
    "rawTitle": "PLAVE X RIIZE 'Lowkey' MV",
@@ -2035,6 +2206,25 @@
    "embedCheck": "player+oembed"
   },
   {
+   "videoId": "0SIaCaf6MDQ",
+   "title": "풍선인간(Aerotherapy)",
+   "artist": "oftheblue",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/0SIaCaf6MDQ/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · JYP",
+   "moods": [
+    "신나는"
+   ],
+   "views": 2480123,
+   "publishedAt": "2026-12-21",
+   "channel": "JYP Entertainment",
+   "rawTitle": "oftheblue(오브더블루) \"풍선인간(Aerotherapy)\"_Imagined_Artwork_Final",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
    "videoId": "kN3g_BTERC0",
    "title": "Click Flick",
    "artist": "The Wildcard Club",
@@ -2046,7 +2236,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 2389791,
+   "views": 2392422,
    "publishedAt": "2026-11-20",
    "channel": "HYBE LABELS",
    "rawTitle": "The Wildcard Club 'Click Flick' Official MV  |  AmaLee, Dokibird, ironmouse, Rin Penrose",
@@ -2066,30 +2256,11 @@
     "신나는"
    ],
    "views": 2324046,
-   "publishedAt": "",
+   "publishedAt": "2026-02-21",
    "channel": "BLACKPINK",
    "rawTitle": "BLACKPINK - HITS 100 MILLION SUBSCRIBERS ON YOUTUBEㅣThank you BLINKs!",
    "embedOk": true,
    "embedCheck": "player+oembed"
-  },
-  {
-   "videoId": "0SIaCaf6MDQ",
-   "title": "풍선인간(Aerotherapy)",
-   "artist": "oftheblue",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/0SIaCaf6MDQ/hqdefault.jpg",
-   "genre": "K-POP",
-   "playlist": "최신 K-POP · JYP",
-   "moods": [
-    "신나는"
-   ],
-   "views": 2278469,
-   "publishedAt": "2026-12-21",
-   "channel": "JYP Entertainment",
-   "rawTitle": "oftheblue(오브더블루) \"풍선인간(Aerotherapy)\"_Imagined_Artwork_Final",
-   "embedOk": true,
-   "embedCheck": "rss"
   },
   {
    "videoId": "7mnVbFdwnzc",
@@ -2181,7 +2352,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 1885256,
+   "views": 1886463,
    "publishedAt": "2026-11-03",
    "channel": "SMTOWN",
    "rawTitle": "Red Velvet - IRENE & SEULGI 'Cheetah' MV",
@@ -2201,7 +2372,7 @@
     "신나는"
    ],
    "views": 1823977,
-   "publishedAt": "",
+   "publishedAt": "2026-03-01",
    "channel": "BLACKPINK",
    "rawTitle": "BLACKPINK - ‘GO’ (Official Audio)",
    "embedOk": true,
@@ -2219,7 +2390,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 1697344,
+   "views": 1704015,
    "publishedAt": "2026-11-30",
    "channel": "HYBE LABELS",
    "rawTitle": "TXT (투모로우바이투게더) ‘Sweet Dreams’ Official MV",
@@ -2314,7 +2485,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 1440596,
+   "views": 1442797,
    "publishedAt": "2026-12-04",
    "channel": "SMTOWN",
    "rawTitle": "[SM Classics] 서울시립교향악단 '첫 눈 (Orchestra Ver.)' MV",
@@ -2361,6 +2532,25 @@
    "embedCheck": "player+oembed"
   },
   {
+   "videoId": "gWU4TAtoy-k",
+   "title": "2026 YG GLOBAL AUDITION",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/gWU4TAtoy-k/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · YG",
+   "moods": [
+    "신나는"
+   ],
+   "views": 1082079,
+   "publishedAt": "2026-08-10",
+   "channel": "YG ENTERTAINMENT",
+   "rawTitle": "2026 YG GLOBAL AUDITION",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
    "videoId": "QeTNjrmsUwc",
    "title": "Til We Meet Again",
    "artist": "aespa",
@@ -2391,7 +2581,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 857351,
+   "views": 858914,
    "publishedAt": "2026-12-15",
    "channel": "JYP Entertainment",
    "rawTitle": "[2026 JYP EDM DAY] Every Dream Matters! (w.SKZOO)",
@@ -2527,7 +2717,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 358787,
+   "views": 359435,
    "publishedAt": "2026-11-24",
    "channel": "HYBE LABELS",
    "rawTitle": "[2026 BIGHIT MUSIC GLOBAL AUDITION] 🌟 Message From #CORTIS",
@@ -2565,7 +2755,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 329822,
+   "views": 346576,
    "publishedAt": "2026-12-22",
    "channel": "HYBE LABELS",
    "rawTitle": "ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film",
@@ -2586,7 +2776,7 @@
     "청량"
    ],
    "views": 302126,
-   "publishedAt": "",
+   "publishedAt": "2026-09-15",
    "channel": "HYBE LABELS",
    "rawTitle": "BOYNEXTDOOR (보이넥스트도어) [HOME: DELUXE] Concept Film : OVERDRIVE ver.",
    "embedOk": true,
@@ -2606,7 +2796,7 @@
     "청량"
    ],
    "views": 301039,
-   "publishedAt": "",
+   "publishedAt": "2026-09-21",
    "channel": "HYBE LABELS",
    "rawTitle": "BOYNEXTDOOR (보이넥스트도어) [HOME: DELUXE] Sneak Peek",
    "embedOk": true,
@@ -2644,7 +2834,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 272276,
+   "views": 272708,
    "publishedAt": "2026-12-16",
    "channel": "JYP Entertainment",
    "rawTitle": "[2026 JYP EDM DAY] 리노의 첫 연기 도전🐰",
@@ -2663,7 +2853,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 240572,
+   "views": 241057,
    "publishedAt": "2026-12-16",
    "channel": "JYP Entertainment",
    "rawTitle": "[2026 JYP EDM DAY] 아이엔의 첫 연기 도전🦊",
@@ -2682,7 +2872,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 240069,
+   "views": 240428,
    "publishedAt": "2026-11-16",
    "channel": "HYBE LABELS",
    "rawTitle": "TXT (투모로우바이투게더) ‘Angel Bite’ Official MV",
@@ -2788,6 +2978,44 @@
    "embedCheck": "player+oembed"
   },
   {
+   "videoId": "hyYkvbMt-rE",
+   "title": "Playlist 고작 이별하기 위해 널 사랑한 건 아닌데 (Singing My Blues)",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/hyYkvbMt-rE/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · YG",
+   "moods": [
+    "신나는"
+   ],
+   "views": 183384,
+   "publishedAt": "2026-11-19",
+   "channel": "YG ENTERTAINMENT",
+   "rawTitle": "[Playlist] 고작 이별하기 위해 널 사랑한 건 아닌데 (Singing My Blues)",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "u33Nma8tW5A",
+   "title": "1997-2026",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/u33Nma8tW5A/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · YG",
+   "moods": [
+    "신나는"
+   ],
+   "views": 180066,
+   "publishedAt": "2026-11-26",
+   "channel": "YG ENTERTAINMENT",
+   "rawTitle": "[Playlist] 힙합은 기세다. YG HIPHOP ARCHIVE | 1997-2026",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
    "videoId": "sIZ_c3zgr-E",
    "title": "Burn It Down (선의의 경쟁 OST)",
    "artist": "김예지",
@@ -2859,10 +3087,30 @@
    "moods": [
     "신나는"
    ],
-   "views": 116847,
+   "views": 117084,
    "publishedAt": "2026-12-16",
    "channel": "JYP Entertainment",
    "rawTitle": "[2026 JYP EDM DAY] 방찬의 첫 연기 도전🐺",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "t3ob_lqe0-c",
+   "title": "MV Gwyn Dorado _ Goose's Dream (Kor ver.)(거위의 꿈)",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/t3ob_lqe0-c/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 116874,
+   "publishedAt": "2026-12-22",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "[MV] Gwyn Dorado _ Goose's Dream (Kor ver.)(거위의 꿈)",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -2878,7 +3126,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 90973,
+   "views": 91598,
    "publishedAt": "2026-12-10",
    "channel": "HYBE LABELS",
    "rawTitle": "민규 (MINGYU) '헬렐레 (Helelleh)' Official MV",
@@ -2937,7 +3185,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 50242,
+   "views": 50433,
    "publishedAt": "2026-12-02",
    "channel": "SMTOWN",
    "rawTitle": "2027 SM GLOBAL AUDITION",
@@ -2956,10 +3204,30 @@
    "moods": [
     "신나는"
    ],
-   "views": 48399,
+   "views": 48439,
    "publishedAt": "2026-12-08",
    "channel": "JYP Entertainment",
    "rawTitle": "JYP 접근성 개선 프로젝트 [NEXZ 1ST ASIA TOUR  SAUCIN' THE WORLD]",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "3WrULHEk2qE",
+   "title": "MV HADES(하데스) _ ZOOM",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/3WrULHEk2qE/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 42929,
+   "publishedAt": "2026-12-22",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "[MV] HADES(하데스) _ ZOOM",
    "embedOk": true,
    "embedCheck": "rss"
   },
@@ -2975,7 +3243,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 40046,
+   "views": 40060,
    "publishedAt": "2026-11-24",
    "channel": "SMTOWN",
    "rawTitle": "SMTOWN RUN CLUB 26 | Recap Video",
@@ -3003,6 +3271,66 @@
    "embedCheck": "player+oembed"
   },
   {
+   "videoId": "qgLKi44RrHQ",
+   "title": "흰 눈이 내리던 날 (Make It Christmas)",
+   "artist": "Moon Byul",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/qgLKi44RrHQ/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 22800,
+   "publishedAt": "2026-12-23",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "문별 (Moon Byul) '흰 눈이 내리던 날 (Make It Christmas)' MV",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "988EbQfanjo",
+   "title": "11:11",
+   "artist": "Moon Byul",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/988EbQfanjo/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 19215,
+   "publishedAt": "2026-12-23",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "문별 (Moon Byul) '11:11' MV",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "iByVot2atlE",
+   "title": "겨울이 오면 (Our Winter)",
+   "artist": "Moon Byul",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/iByVot2atlE/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 15432,
+   "publishedAt": "2026-12-22",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "[MV] 문별 (Moon Byul) '겨울이 오면 (Our Winter)'",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
    "videoId": "tuJNrs2RMKM",
    "title": "OVER N OVER",
    "artist": "NTX",
@@ -3023,6 +3351,26 @@
    "embedCheck": "player+oembed"
   },
   {
+   "videoId": "1zP2oPulAU4",
+   "title": "Nice 2 meet U",
+   "artist": "Moon Byul",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/1zP2oPulAU4/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 12844,
+   "publishedAt": "2026-12-23",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "문별 (Moon Byul) 'Nice 2 meet U' MV",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
    "videoId": "VD5w0ZaNhkA",
    "title": "Why (Feat. JENNA SUHL)",
    "artist": "Brody",
@@ -3041,6 +3389,86 @@
    "rawTitle": "Brody (브로디) - Why (Feat. JENNA SUHL)",
    "embedOk": true,
    "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "RjUbel5A1fE",
+   "title": "MV gavy nj project group H7美人(미인) _ LOVE ALL",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/RjUbel5A1fE/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 8339,
+   "publishedAt": "2026-12-22",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "[MV] gavy nj project group [H7美人(미인)] _ LOVE ALL",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "FuelKk46UFA",
+   "title": "MV BUMKEY(범키) _ Love One Another",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/FuelKk46UFA/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 7885,
+   "publishedAt": "2026-12-23",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "[MV] BUMKEY(범키) _ Love One Another",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "DoyaLQyrkRE",
+   "title": "MV FIVE O ONE _ For Your Love",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/DoyaLQyrkRE/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 7574,
+   "publishedAt": "2026-12-22",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "[MV] FIVE O ONE _ For Your Love",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "y0wzEYpwT_k",
+   "title": "MV Sung Si Kyung(성시경) _ Love is closer than it appears(사랑이 눈에 보이는 것보다 가까이 있음)",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/y0wzEYpwT_k/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 6144,
+   "publishedAt": "2026-12-24",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "[MV] Sung Si Kyung(성시경) _ Love is closer than it appears(사랑이 눈에 보이는 것보다 가까이 있음)",
+   "embedOk": true,
+   "embedCheck": "rss"
   },
   {
    "videoId": "NCdFXI_ON74",
@@ -3101,6 +3529,26 @@
    "rawTitle": "한서인 - 시간을 지나 [Music Video]",
    "embedOk": true,
    "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "kcfKGFhPr-I",
+   "title": "MV Kim Min Wool(김민울) _ Why Us?(왜 헤어져요)",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/kcfKGFhPr-I/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 3362,
+   "publishedAt": "2026-12-24",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "[MV] Kim Min Wool(김민울) _ Why Us?(왜 헤어져요)",
+   "embedOk": true,
+   "embedCheck": "rss"
   },
   {
    "videoId": "JsT445NqkMk",
@@ -3301,6 +3749,46 @@
    "rawTitle": "Macker & Filip Grönlund - Promise [Music Video]",
    "embedOk": true,
    "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "bDASXZ6-EE4",
+   "title": "MV Tiger JK, yoonmirae(윤미래) _ Let Me Love You (Winter Mix)",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/bDASXZ6-EE4/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 277,
+   "publishedAt": "2026-12-24",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "[MV] Tiger JK, yoonmirae(윤미래) _ Let Me Love You (Winter Mix) (Visualizer)",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "G7jobwv2k2A",
+   "title": "MV Nilo(닐로) _ NEUL(늘)",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/G7jobwv2k2A/hqdefault.jpg",
+   "genre": "K-POP",
+   "playlist": "최신 K-POP · 1theK",
+   "moods": [
+    "신나는",
+    "청량"
+   ],
+   "views": 265,
+   "publishedAt": "2026-12-24",
+   "channel": "1theK (원더케이)",
+   "rawTitle": "[MV] Nilo(닐로) _ NEUL(늘) (Lyric Video)",
+   "embedOk": true,
+   "embedCheck": "rss"
   },
   {
    "videoId": "hal7M_k5t7E",
@@ -4080,6 +4568,26 @@
    "embedCheck": "player+oembed"
   },
   {
+   "videoId": "lCwi45I2FAI",
+   "title": "Realaxing Music for Healing Meditaion Music for Stress",
+   "artist": "Healing with Music Soul",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/lCwi45I2FAI/hqdefault.jpg",
+   "genre": "발라드",
+   "playlist": "최신 라이브 · Dingo Music",
+   "moods": [
+    "감성",
+    "잔잔한"
+   ],
+   "views": 16,
+   "publishedAt": "2024-07-24",
+   "channel": "Healing with Music Soul",
+   "rawTitle": "Realaxing Music for Healing Meditaion Music for Stress",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
    "videoId": "db1T6cARYiY",
    "title": "CHRISTIAN",
    "artist": "Zior Park",
@@ -4772,7 +5280,7 @@
     "신나는"
    ],
    "views": 178901374,
-   "publishedAt": "",
+   "publishedAt": "2020-10-29",
    "channel": "Dua Lipa",
    "rawTitle": "Break My Heart",
    "embedOk": true,
@@ -4893,6 +5401,25 @@
    "embedCheck": "player+oembed"
   },
   {
+   "videoId": "rEil8hvXqi0",
+   "title": "VOID",
+   "artist": "Melanie Martinez",
+   "duration": "4:08",
+   "durationSec": 248,
+   "thumbnail": "https://i.ytimg.com/vi/rEil8hvXqi0/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "Melanie Martinez 필청 트랙",
+   "moods": [
+    "잔잔한"
+   ],
+   "views": 17561431,
+   "publishedAt": "2023-03-30",
+   "channel": "Melanie Martinez - Topic",
+   "rawTitle": "VOID",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
    "videoId": "R9xWtB0eS1c",
    "title": "NIGHTS LIKE THESE",
    "artist": "Benson Boone",
@@ -4905,7 +5432,7 @@
     "잔잔한"
    ],
    "views": 13683009,
-   "publishedAt": "",
+   "publishedAt": "2022-07-28",
    "channel": "Benson Boone",
    "rawTitle": "NIGHTS LIKE THESE",
    "embedOk": true,
@@ -4943,7 +5470,7 @@
     "잔잔한"
    ],
    "views": 9203684,
-   "publishedAt": "",
+   "publishedAt": "2023-03-02",
    "channel": "Benson Boone",
    "rawTitle": "Sugar Sweet",
    "embedOk": true,
@@ -4962,7 +5489,7 @@
     "잔잔한"
    ],
    "views": 8148179,
-   "publishedAt": "",
+   "publishedAt": "2023-11-09",
    "channel": "Benson Boone",
    "rawTitle": "To Love Someone",
    "embedOk": true,
@@ -4980,7 +5507,7 @@
    "moods": [
     "신나는"
    ],
-   "views": 7784513,
+   "views": 7784609,
    "publishedAt": "2019-08-29",
    "channel": "Tones And I - Topic",
    "rawTitle": "Johnny Run Away",
@@ -5026,6 +5553,25 @@
    "embedCheck": "player+oembed"
   },
   {
+   "videoId": "iW1djiqFzAk",
+   "title": "BATTLE OF THE LARYNX",
+   "artist": "Melanie Martinez",
+   "duration": "5:29",
+   "durationSec": 329,
+   "thumbnail": "https://i.ytimg.com/vi/iW1djiqFzAk/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "Melanie Martinez 필청 트랙",
+   "moods": [
+    "잔잔한"
+   ],
+   "views": 6670845,
+   "publishedAt": "2023-03-30",
+   "channel": "Melanie Martinez - Topic",
+   "rawTitle": "BATTLE OF THE LARYNX",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
    "videoId": "IGM-B6CaP0c",
    "title": "Falling Forever",
    "artist": "Dua Lipa",
@@ -5057,7 +5603,7 @@
     "잔잔한"
    ],
    "views": 5996368,
-   "publishedAt": "",
+   "publishedAt": "2023-05-04",
    "channel": "Benson Boone - Topic",
    "rawTitle": "Little Runaway",
    "embedOk": true,
@@ -5095,7 +5641,7 @@
     "잔잔한"
    ],
    "views": 5702084,
-   "publishedAt": "",
+   "publishedAt": "2022-07-28",
    "channel": "Benson Boone",
    "rawTitle": "Better Alone",
    "embedOk": true,
@@ -5117,6 +5663,25 @@
    "publishedAt": "2019-08-29",
    "channel": "Tones And I",
    "rawTitle": "The Kids Are Coming",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "-Oi-5rudfQ4",
+   "title": "Soap",
+   "artist": "Melanie Martinez",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/-Oi-5rudfQ4/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "Melanie Martinez 필청 트랙",
+   "moods": [
+    "잔잔한"
+   ],
+   "views": 4639318,
+   "publishedAt": "2017-01-29",
+   "channel": "Melanie Martinez - Topic",
+   "rawTitle": "Soap",
    "embedOk": true,
    "embedCheck": "player+oembed"
   },
@@ -5171,7 +5736,7 @@
     "잔잔한"
    ],
    "views": 4342635,
-   "publishedAt": "",
+   "publishedAt": "2023-05-04",
    "channel": "Benson Boone",
    "rawTitle": "Coffee Cake",
    "embedOk": true,
@@ -5190,9 +5755,28 @@
     "잔잔한"
    ],
    "views": 4185086,
-   "publishedAt": "",
+   "publishedAt": "2022-07-28",
    "channel": "Benson Boone",
    "rawTitle": "ROOM FOR 2",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "dSYmojI2i1Q",
+   "title": "Carousel",
+   "artist": "Melanie Martinez",
+   "duration": "3:51",
+   "durationSec": 231,
+   "thumbnail": "https://i.ytimg.com/vi/dSYmojI2i1Q/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "Melanie Martinez 필청 트랙",
+   "moods": [
+    "잔잔한"
+   ],
+   "views": 4088204,
+   "publishedAt": "2017-02-18",
+   "channel": "Melanie Martinez - Topic",
+   "rawTitle": "Carousel",
    "embedOk": true,
    "embedCheck": "player+oembed"
   },
@@ -5216,6 +5800,25 @@
    "embedCheck": "player+oembed"
   },
   {
+   "videoId": "nEcS5DOmiRY",
+   "title": "Drama Club",
+   "artist": "Melanie Martinez",
+   "duration": "3:46",
+   "durationSec": 226,
+   "thumbnail": "https://i.ytimg.com/vi/nEcS5DOmiRY/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "Melanie Martinez 필청 트랙",
+   "moods": [
+    "잔잔한"
+   ],
+   "views": 3814918,
+   "publishedAt": "2019-09-05",
+   "channel": "Melanie Martinez - Topic",
+   "rawTitle": "Drama Club",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
    "videoId": "e2dqLb5IfSA",
    "title": "Let Me Go",
    "artist": "Benson Boone",
@@ -5228,7 +5831,7 @@
     "잔잔한"
    ],
    "views": 3707936,
-   "publishedAt": "",
+   "publishedAt": "2022-07-28",
    "channel": "Benson Boone",
    "rawTitle": "Let Me Go",
    "embedOk": true,
@@ -5266,7 +5869,7 @@
     "신나는"
    ],
    "views": 3273598,
-   "publishedAt": "",
+   "publishedAt": "2016-10-27",
    "channel": "Dua Lipa",
    "rawTitle": "Room for 2",
    "embedOk": true,
@@ -5285,7 +5888,7 @@
     "잔잔한"
    ],
    "views": 2862940,
-   "publishedAt": "",
+   "publishedAt": "2023-05-04",
    "channel": "Benson Boone",
    "rawTitle": "Lovely Darling",
    "embedOk": true,
@@ -5349,6 +5952,25 @@
    "embedCheck": "player+oembed"
   },
   {
+   "videoId": "DWvuD31VG6Q",
+   "title": "ur just horny",
+   "artist": "GAYLE",
+   "duration": "2:59",
+   "durationSec": 179,
+   "thumbnail": "https://i.ytimg.com/vi/DWvuD31VG6Q/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "GAYLE 필청 트랙",
+   "moods": [
+    "신나는"
+   ],
+   "views": 2001560,
+   "publishedAt": "2022-03-17",
+   "channel": "GAYLE - Topic",
+   "rawTitle": "ur just horny",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
    "videoId": "1jzpNaSDnJI",
    "title": "Colourblind",
    "artist": "Tones And I",
@@ -5406,6 +6028,44 @@
    "embedCheck": "player+oembed"
   },
   {
+   "videoId": "8GgpY2WZkdU",
+   "title": "Wheels on the Bus",
+   "artist": "Melanie Martinez",
+   "duration": "3:41",
+   "durationSec": 221,
+   "thumbnail": "https://i.ytimg.com/vi/8GgpY2WZkdU/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "Melanie Martinez 필청 트랙",
+   "moods": [
+    "잔잔한"
+   ],
+   "views": 1344324,
+   "publishedAt": "2019-09-05",
+   "channel": "Melanie Martinez - Topic",
+   "rawTitle": "Wheels on the Bus",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "EyxTm1OZSBI",
+   "title": "Strawberry Shortcake",
+   "artist": "Melanie Martinez",
+   "duration": "3:05",
+   "durationSec": 185,
+   "thumbnail": "https://i.ytimg.com/vi/EyxTm1OZSBI/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "Melanie Martinez 필청 트랙",
+   "moods": [
+    "잔잔한"
+   ],
+   "views": 1262500,
+   "publishedAt": "2019-09-05",
+   "channel": "Melanie Martinez - Topic",
+   "rawTitle": "Strawberry Shortcake",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
    "videoId": "KG-5e9_uBkY",
    "title": "Eyes Don’t Lie",
    "artist": "Tones And I",
@@ -5456,9 +6116,85 @@
     "신나는"
    ],
    "views": 908119,
-   "publishedAt": "",
+   "publishedAt": "2021-02-11",
    "channel": "Dua Lipa",
    "rawTitle": "Good In Bed",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "kBbkkaJI7z4",
+   "title": "Recess",
+   "artist": "Melanie Martinez",
+   "duration": "3:51",
+   "durationSec": 231,
+   "thumbnail": "https://i.ytimg.com/vi/kBbkkaJI7z4/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "Melanie Martinez 필청 트랙",
+   "moods": [
+    "잔잔한"
+   ],
+   "views": 889079,
+   "publishedAt": "2019-09-05",
+   "channel": "Melanie Martinez - Topic",
+   "rawTitle": "Recess",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "ZQ6yslKyANI",
+   "title": "Orange Juice",
+   "artist": "Melanie Martinez",
+   "duration": "3:38",
+   "durationSec": 218,
+   "thumbnail": "https://i.ytimg.com/vi/ZQ6yslKyANI/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "Melanie Martinez 필청 트랙",
+   "moods": [
+    "잔잔한"
+   ],
+   "views": 800460,
+   "publishedAt": "2019-09-05",
+   "channel": "Melanie Martinez - Topic",
+   "rawTitle": "Orange Juice",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "7vEe8ZyCpN4",
+   "title": "butterflies",
+   "artist": "GAYLE",
+   "duration": "2:17",
+   "durationSec": 137,
+   "thumbnail": "https://i.ytimg.com/vi/7vEe8ZyCpN4/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "GAYLE 필청 트랙",
+   "moods": [
+    "신나는"
+   ],
+   "views": 729192,
+   "publishedAt": "2023-07-20",
+   "channel": "GAYLE - Topic",
+   "rawTitle": "butterflies",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "9mt11RgnZN4",
+   "title": "luv starved",
+   "artist": "GAYLE",
+   "duration": "2:41",
+   "durationSec": 161,
+   "thumbnail": "https://i.ytimg.com/vi/9mt11RgnZN4/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "GAYLE 필청 트랙",
+   "moods": [
+    "신나는"
+   ],
+   "views": 610256,
+   "publishedAt": "2022-03-17",
+   "channel": "GAYLE - Topic",
+   "rawTitle": "luv starved",
    "embedOk": true,
    "embedCheck": "player+oembed"
   },
@@ -5474,10 +6210,29 @@
    "moods": [
     "신나는"
    ],
-   "views": 559679,
+   "views": 559683,
    "publishedAt": "2024-02-01",
    "channel": "Tones And I - Topic",
    "rawTitle": "Dreaming",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "e1-k3CLCeHg",
+   "title": "kinda smacks",
+   "artist": "Royal & the Serpent",
+   "duration": "2:17",
+   "durationSec": 137,
+   "thumbnail": "https://i.ytimg.com/vi/e1-k3CLCeHg/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "GAYLE 필청 트랙",
+   "moods": [
+    "신나는"
+   ],
+   "views": 452034,
+   "publishedAt": "2024-02-15",
+   "channel": "Royal & the Serpent - Topic",
+   "rawTitle": "kinda smacks",
    "embedOk": true,
    "embedCheck": "player+oembed"
   },
@@ -5493,10 +6248,48 @@
    "moods": [
     "신나는"
    ],
-   "views": 450906,
+   "views": 451028,
    "publishedAt": "2023-03-30",
    "channel": "Tones And I - Topic",
    "rawTitle": "I Am Free",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "Nx6je3hWKYY",
+   "title": "ALEX",
+   "artist": "GAYLE",
+   "duration": "2:55",
+   "durationSec": 175,
+   "thumbnail": "https://i.ytimg.com/vi/Nx6je3hWKYY/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "GAYLE 필청 트랙",
+   "moods": [
+    "신나는"
+   ],
+   "views": 426427,
+   "publishedAt": "2022-10-06",
+   "channel": "GAYLE - Topic",
+   "rawTitle": "ALEX",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "P6beXj9cVUI",
+   "title": "god has a sense of humor",
+   "artist": "GAYLE",
+   "duration": "2:51",
+   "durationSec": 171,
+   "thumbnail": "https://i.ytimg.com/vi/P6beXj9cVUI/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "GAYLE 필청 트랙",
+   "moods": [
+    "신나는"
+   ],
+   "views": 411474,
+   "publishedAt": "2022-08-25",
+   "channel": "GAYLE - Topic",
+   "rawTitle": "god has a sense of humor",
    "embedOk": true,
    "embedCheck": "player+oembed"
   },
@@ -5512,10 +6305,29 @@
    "moods": [
     "신나는"
    ],
-   "views": 367333,
+   "views": 367335,
    "publishedAt": "2024-03-11",
    "channel": "Tones And I - Topic",
    "rawTitle": "I Get High",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
+   "videoId": "GqIVrFoSoDc",
+   "title": "sleeping with my friends",
+   "artist": "GAYLE",
+   "duration": "2:49",
+   "durationSec": 169,
+   "thumbnail": "https://i.ytimg.com/vi/GqIVrFoSoDc/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "GAYLE 필청 트랙",
+   "moods": [
+    "신나는"
+   ],
+   "views": 272550,
+   "publishedAt": "2022-03-17",
+   "channel": "GAYLE - Topic",
+   "rawTitle": "sleeping with my friends",
    "embedOk": true,
    "embedCheck": "player+oembed"
   },
@@ -5539,6 +6351,25 @@
    "embedCheck": "player+oembed"
   },
   {
+   "videoId": "9iVp_T-qDp0",
+   "title": "e-z (feat. UPSAHL & Blu DeTiger)",
+   "artist": "GAYLE",
+   "duration": "2:46",
+   "durationSec": 166,
+   "thumbnail": "https://i.ytimg.com/vi/9iVp_T-qDp0/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "GAYLE 필청 트랙",
+   "moods": [
+    "신나는"
+   ],
+   "views": 221094,
+   "publishedAt": "2022-03-17",
+   "channel": "GAYLE - Topic",
+   "rawTitle": "e-z (feat. UPSAHL & Blu DeTiger)",
+   "embedOk": true,
+   "embedCheck": "player+oembed"
+  },
+  {
    "videoId": "iof62juGEHM",
    "title": "The Greatest",
    "artist": "Tones And I",
@@ -5558,61 +6389,284 @@
    "embedCheck": "player+oembed"
   },
   {
-   "videoId": "Nx6je3hWKYY",
-   "title": "ALEX",
-   "artist": "GAYLE",
-   "duration": "2:55",
-   "durationSec": 175,
-   "thumbnail": "https://i.ytimg.com/vi/Nx6je3hWKYY/hqdefault.jpg",
+   "videoId": "GKOyLLtwPME",
+   "title": "It's Beginning to Look a Lot Like Christmas 가사 번역",
+   "artist": "Michael Bublé",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/GKOyLLtwPME/hqdefault.jpg",
    "genre": "팝송",
-   "playlist": "GAYLE 필청 트랙",
+   "playlist": "최신 가요 · Warner",
    "moods": [
-    "신나는"
+    "드라이브",
+    "청량"
    ],
-   "views": 0,
-   "publishedAt": "",
-   "channel": "GAYLE - Topic",
-   "rawTitle": "ALEX",
+   "views": 4257,
+   "publishedAt": "2026-12-18",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "마이클 부블레 (Michael Bublé) - It's Beginning to Look a Lot Like Christmas 가사 번역 뮤직비디오",
    "embedOk": true,
-   "embedCheck": "player+oembed"
+   "embedCheck": "rss"
   },
   {
-   "videoId": "iW1djiqFzAk",
-   "title": "BATTLE OF THE LARYNX",
-   "artist": "Melanie Martinez",
-   "duration": "5:29",
-   "durationSec": 329,
-   "thumbnail": "https://i.ytimg.com/vi/iW1djiqFzAk/hqdefault.jpg",
+   "videoId": "e6D4v4ZdkLw",
+   "title": "Hotel December",
+   "artist": "GEMBIT",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/e6D4v4ZdkLw/hqdefault.jpg",
    "genre": "팝송",
-   "playlist": "Melanie Martinez 필청 트랙",
+   "playlist": "최신 가요 · Warner",
    "moods": [
-    "잔잔한"
+    "드라이브",
+    "청량"
    ],
-   "views": 0,
-   "publishedAt": "",
-   "channel": "Melanie Martinez - Topic",
-   "rawTitle": "BATTLE OF THE LARYNX",
+   "views": 3070,
+   "publishedAt": "2026-12-20",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "GEMBIT (잼빗) - Hotel December",
    "embedOk": true,
-   "embedCheck": "player+oembed"
+   "embedCheck": "rss"
   },
   {
-   "videoId": "dSYmojI2i1Q",
-   "title": "Carousel",
-   "artist": "Melanie Martinez",
-   "duration": "3:51",
-   "durationSec": 231,
-   "thumbnail": "https://i.ytimg.com/vi/dSYmojI2i1Q/hqdefault.jpg",
+   "videoId": "skMQSai6GoM",
+   "title": "Bluff",
+   "artist": "COII",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/skMQSai6GoM/hqdefault.jpg",
    "genre": "팝송",
-   "playlist": "Melanie Martinez 필청 트랙",
+   "playlist": "최신 가요 · Warner",
    "moods": [
-    "잔잔한"
+    "드라이브",
+    "청량"
    ],
-   "views": 0,
-   "publishedAt": "",
-   "channel": "Melanie Martinez - Topic",
-   "rawTitle": "Carousel",
+   "views": 3068,
+   "publishedAt": "2026-12-17",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "COII - Bluff [Lyric Video]",
    "embedOk": true,
-   "embedCheck": "player+oembed"
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "kYRAnJuDcgM",
+   "title": "GTA VI: The Album 전곡 듣기",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/kYRAnJuDcgM/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "최신 가요 · Warner",
+   "moods": [
+    "드라이브",
+    "청량"
+   ],
+   "views": 2807,
+   "publishedAt": "2026-12-10",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "[Playlist] 바이스 시티의 밤거리를 질주해🌃 | GTA VI: The Album 전곡 듣기",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "ZGWSpmuU6qo",
+   "title": "Holy Happy Day",
+   "artist": "LEE DAEYEOL",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/ZGWSpmuU6qo/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "최신 가요 · Warner",
+   "moods": [
+    "드라이브",
+    "청량"
+   ],
+   "views": 2800,
+   "publishedAt": "2026-12-14",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "이대열 (LEE DAEYEOL) - Holy Happy Day [Music Video]",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "kMj5oGp2jzI",
+   "title": "고점 뚫고 또 신고가 갱신 중인 돈 톨리버",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/kMj5oGp2jzI/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "최신 가요 · Warner",
+   "moods": [
+    "드라이브",
+    "청량"
+   ],
+   "views": 2330,
+   "publishedAt": "2026-12-15",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "고점 뚫고 또 신고가 갱신 중인 돈 톨리버📈🔥",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "zzSYvlSIO8c",
+   "title": "Funeral 가사 번역",
+   "artist": "Ashe",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/zzSYvlSIO8c/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "최신 가요 · Warner",
+   "moods": [
+    "드라이브",
+    "청량"
+   ],
+   "views": 2158,
+   "publishedAt": "2026-12-15",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "애쉬 (Ashe) - Funeral 가사 번역 뮤직비디오",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "HacRSoJbds8",
+   "title": "Happy New Year (Feat. Oh Yun)",
+   "artist": "뎁트",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/HacRSoJbds8/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "최신 가요 · Warner",
+   "moods": [
+    "드라이브",
+    "청량"
+   ],
+   "views": 1777,
+   "publishedAt": "2026-12-23",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "뎁트 - Happy New Year (Feat. Oh Yun) [Lyric Video]",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "xJZfpl3XgOE",
+   "title": "Silent Night",
+   "artist": "DALL",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/xJZfpl3XgOE/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "최신 가요 · Warner",
+   "moods": [
+    "드라이브",
+    "청량"
+   ],
+   "views": 1740,
+   "publishedAt": "2026-12-15",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "DALL(달) - Silent Night [Music Video]",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "_tAOPYeJCtk",
+   "title": "#ONTHISDAY Skrillex Bangarang",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/_tAOPYeJCtk/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "최신 가요 · Warner",
+   "moods": [
+    "드라이브",
+    "청량"
+   ],
+   "views": 1551,
+   "publishedAt": "2026-12-23",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "#ONTHISDAY Skrillex [Bangarang]",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "Ocqbc_sWbtA",
+   "title": "you know",
+   "artist": "Paul Blanco",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/Ocqbc_sWbtA/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "최신 가요 · Warner",
+   "moods": [
+    "드라이브",
+    "청량"
+   ],
+   "views": 1297,
+   "publishedAt": "2026-12-24",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "Paul Blanco, 이루마 - you know [Lyric Video]",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "BvRPhblFNCU",
+   "title": "Stop The Wedding! 댓글 모음.zip",
+   "artist": "#EVENT 가사 한 줄 한 줄에 공감과 드립이 쏟아지는 애쉬",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/BvRPhblFNCU/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "최신 가요 · Warner",
+   "moods": [
+    "드라이브",
+    "청량"
+   ],
+   "views": 1112,
+   "publishedAt": "2026-12-22",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "#EVENT 가사 한 줄 한 줄에 공감과 드립이 쏟아지는 애쉬(Ashe) - Stop The Wedding! 댓글 모음.zip",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "lwrrG1jHZ9Y",
+   "title": "˗ˋˏ와 편집하면서도 잠들 뻔했어ˎˊ˗",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/lwrrG1jHZ9Y/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "최신 가요 · Warner",
+   "moods": [
+    "드라이브",
+    "청량"
+   ],
+   "views": 1002,
+   "publishedAt": "2026-12-17",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "˗ˋˏ와 편집하면서도 잠들 뻔했어ˎˊ˗",
+   "embedOk": true,
+   "embedCheck": "rss"
+  },
+  {
+   "videoId": "UxV9vMr5E6E",
+   "title": "#EVENT 크리스마스 D-14",
+   "artist": "Various Artists",
+   "duration": "3:30",
+   "durationSec": 210,
+   "thumbnail": "https://i.ytimg.com/vi/UxV9vMr5E6E/hqdefault.jpg",
+   "genre": "팝송",
+   "playlist": "최신 가요 · Warner",
+   "moods": [
+    "드라이브",
+    "청량"
+   ],
+   "views": 949,
+   "publishedAt": "2026-12-11",
+   "channel": "워너뮤직코리아 (Warner Music Korea)",
+   "rawTitle": "#EVENT 크리스마스 D-14✨",
+   "embedOk": true,
+   "embedCheck": "rss"
   },
   {
    "videoId": "i1M6sGRGY7A",
@@ -5630,44 +6684,6 @@
    "publishedAt": "",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "Dollhouse",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
-   "videoId": "nEcS5DOmiRY",
-   "title": "Drama Club",
-   "artist": "Melanie Martinez",
-   "duration": "3:46",
-   "durationSec": 226,
-   "thumbnail": "https://i.ytimg.com/vi/nEcS5DOmiRY/hqdefault.jpg",
-   "genre": "팝송",
-   "playlist": "Melanie Martinez 필청 트랙",
-   "moods": [
-    "잔잔한"
-   ],
-   "views": 0,
-   "publishedAt": "",
-   "channel": "Melanie Martinez - Topic",
-   "rawTitle": "Drama Club",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
-   "videoId": "ZQ6yslKyANI",
-   "title": "Orange Juice",
-   "artist": "Melanie Martinez",
-   "duration": "3:38",
-   "durationSec": 218,
-   "thumbnail": "https://i.ytimg.com/vi/ZQ6yslKyANI/hqdefault.jpg",
-   "genre": "팝송",
-   "playlist": "Melanie Martinez 필청 트랙",
-   "moods": [
-    "잔잔한"
-   ],
-   "views": 0,
-   "publishedAt": "",
-   "channel": "Melanie Martinez - Topic",
-   "rawTitle": "Orange Juice",
    "embedOk": true,
    "embedCheck": "player+oembed"
   },
@@ -5691,25 +6707,6 @@
    "embedCheck": "player+oembed"
   },
   {
-   "videoId": "kBbkkaJI7z4",
-   "title": "Recess",
-   "artist": "Melanie Martinez",
-   "duration": "3:51",
-   "durationSec": 231,
-   "thumbnail": "https://i.ytimg.com/vi/kBbkkaJI7z4/hqdefault.jpg",
-   "genre": "팝송",
-   "playlist": "Melanie Martinez 필청 트랙",
-   "moods": [
-    "잔잔한"
-   ],
-   "views": 0,
-   "publishedAt": "",
-   "channel": "Melanie Martinez - Topic",
-   "rawTitle": "Recess",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
    "videoId": "bf6hlhpsgsg",
    "title": "SPIDER WEB",
    "artist": "Melanie Martinez",
@@ -5725,139 +6722,6 @@
    "publishedAt": "",
    "channel": "Melanie Martinez - Topic",
    "rawTitle": "SPIDER WEB",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
-   "videoId": "-Oi-5rudfQ4",
-   "title": "Soap",
-   "artist": "Melanie Martinez",
-   "duration": "3:30",
-   "durationSec": 210,
-   "thumbnail": "https://i.ytimg.com/vi/-Oi-5rudfQ4/hqdefault.jpg",
-   "genre": "팝송",
-   "playlist": "Melanie Martinez 필청 트랙",
-   "moods": [
-    "잔잔한"
-   ],
-   "views": 0,
-   "publishedAt": "",
-   "channel": "Melanie Martinez - Topic",
-   "rawTitle": "Soap",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
-   "videoId": "EyxTm1OZSBI",
-   "title": "Strawberry Shortcake",
-   "artist": "Melanie Martinez",
-   "duration": "3:05",
-   "durationSec": 185,
-   "thumbnail": "https://i.ytimg.com/vi/EyxTm1OZSBI/hqdefault.jpg",
-   "genre": "팝송",
-   "playlist": "Melanie Martinez 필청 트랙",
-   "moods": [
-    "잔잔한"
-   ],
-   "views": 0,
-   "publishedAt": "",
-   "channel": "Melanie Martinez - Topic",
-   "rawTitle": "Strawberry Shortcake",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
-   "videoId": "rEil8hvXqi0",
-   "title": "VOID",
-   "artist": "Melanie Martinez",
-   "duration": "4:08",
-   "durationSec": 248,
-   "thumbnail": "https://i.ytimg.com/vi/rEil8hvXqi0/hqdefault.jpg",
-   "genre": "팝송",
-   "playlist": "Melanie Martinez 필청 트랙",
-   "moods": [
-    "잔잔한"
-   ],
-   "views": 0,
-   "publishedAt": "",
-   "channel": "Melanie Martinez - Topic",
-   "rawTitle": "VOID",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
-   "videoId": "8GgpY2WZkdU",
-   "title": "Wheels on the Bus",
-   "artist": "Melanie Martinez",
-   "duration": "3:41",
-   "durationSec": 221,
-   "thumbnail": "https://i.ytimg.com/vi/8GgpY2WZkdU/hqdefault.jpg",
-   "genre": "팝송",
-   "playlist": "Melanie Martinez 필청 트랙",
-   "moods": [
-    "잔잔한"
-   ],
-   "views": 0,
-   "publishedAt": "",
-   "channel": "Melanie Martinez - Topic",
-   "rawTitle": "Wheels on the Bus",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
-   "videoId": "7vEe8ZyCpN4",
-   "title": "butterflies",
-   "artist": "GAYLE",
-   "duration": "2:17",
-   "durationSec": 137,
-   "thumbnail": "https://i.ytimg.com/vi/7vEe8ZyCpN4/hqdefault.jpg",
-   "genre": "팝송",
-   "playlist": "GAYLE 필청 트랙",
-   "moods": [
-    "신나는"
-   ],
-   "views": 0,
-   "publishedAt": "",
-   "channel": "GAYLE - Topic",
-   "rawTitle": "butterflies",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
-   "videoId": "9iVp_T-qDp0",
-   "title": "e-z (feat. UPSAHL & Blu DeTiger)",
-   "artist": "GAYLE",
-   "duration": "2:46",
-   "durationSec": 166,
-   "thumbnail": "https://i.ytimg.com/vi/9iVp_T-qDp0/hqdefault.jpg",
-   "genre": "팝송",
-   "playlist": "GAYLE 필청 트랙",
-   "moods": [
-    "신나는"
-   ],
-   "views": 0,
-   "publishedAt": "",
-   "channel": "GAYLE - Topic",
-   "rawTitle": "e-z (feat. UPSAHL & Blu DeTiger)",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
-   "videoId": "P6beXj9cVUI",
-   "title": "god has a sense of humor",
-   "artist": "GAYLE",
-   "duration": "2:51",
-   "durationSec": 171,
-   "thumbnail": "https://i.ytimg.com/vi/P6beXj9cVUI/hqdefault.jpg",
-   "genre": "팝송",
-   "playlist": "GAYLE 필청 트랙",
-   "moods": [
-    "신나는"
-   ],
-   "views": 0,
-   "publishedAt": "",
-   "channel": "GAYLE - Topic",
-   "rawTitle": "god has a sense of humor",
    "embedOk": true,
    "embedCheck": "player+oembed"
   },
@@ -5881,44 +6745,6 @@
    "embedCheck": "player+oembed"
   },
   {
-   "videoId": "e1-k3CLCeHg",
-   "title": "kinda smacks",
-   "artist": "Royal & the Serpent",
-   "duration": "2:17",
-   "durationSec": 137,
-   "thumbnail": "https://i.ytimg.com/vi/e1-k3CLCeHg/hqdefault.jpg",
-   "genre": "팝송",
-   "playlist": "GAYLE 필청 트랙",
-   "moods": [
-    "신나는"
-   ],
-   "views": 0,
-   "publishedAt": "",
-   "channel": "Royal & the Serpent - Topic",
-   "rawTitle": "kinda smacks",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
-   "videoId": "9mt11RgnZN4",
-   "title": "luv starved",
-   "artist": "GAYLE",
-   "duration": "2:41",
-   "durationSec": 161,
-   "thumbnail": "https://i.ytimg.com/vi/9mt11RgnZN4/hqdefault.jpg",
-   "genre": "팝송",
-   "playlist": "GAYLE 필청 트랙",
-   "moods": [
-    "신나는"
-   ],
-   "views": 0,
-   "publishedAt": "",
-   "channel": "GAYLE - Topic",
-   "rawTitle": "luv starved",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
    "videoId": "x0BrMbSIW_k",
    "title": "orange peel",
    "artist": "GAYLE",
@@ -5934,44 +6760,6 @@
    "publishedAt": "",
    "channel": "GAYLE - Topic",
    "rawTitle": "orange peel",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
-   "videoId": "GqIVrFoSoDc",
-   "title": "sleeping with my friends",
-   "artist": "GAYLE",
-   "duration": "2:49",
-   "durationSec": 169,
-   "thumbnail": "https://i.ytimg.com/vi/GqIVrFoSoDc/hqdefault.jpg",
-   "genre": "팝송",
-   "playlist": "GAYLE 필청 트랙",
-   "moods": [
-    "신나는"
-   ],
-   "views": 0,
-   "publishedAt": "",
-   "channel": "GAYLE - Topic",
-   "rawTitle": "sleeping with my friends",
-   "embedOk": true,
-   "embedCheck": "player+oembed"
-  },
-  {
-   "videoId": "DWvuD31VG6Q",
-   "title": "ur just horny",
-   "artist": "GAYLE",
-   "duration": "2:59",
-   "durationSec": 179,
-   "thumbnail": "https://i.ytimg.com/vi/DWvuD31VG6Q/hqdefault.jpg",
-   "genre": "팝송",
-   "playlist": "GAYLE 필청 트랙",
-   "moods": [
-    "신나는"
-   ],
-   "views": 0,
-   "publishedAt": "",
-   "channel": "GAYLE - Topic",
-   "rawTitle": "ur just horny",
    "embedOk": true,
    "embedCheck": "player+oembed"
   },
